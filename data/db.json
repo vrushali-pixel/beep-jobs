@@ -677,7 +677,7 @@
    "title": "Talent Acquisition Intern",
    "original_title": "Intern - Talent Acquisition",
    "company": "Paytm",
-   "location": "Gurugram, Haryana; Noida, Uttar Pradesh",
+   "location": "Gurugram, Haryana; Noida, Uttar Pradesh; Bengaluru, Karnataka (remote)",
    "cities": [
     "Gurugram",
     "Noida",
@@ -693,7 +693,7 @@
    "url": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805",
    "source": "lever",
    "board": "paytm",
-   "posted": "2026-10-07",
+   "posted": "2026-12-16",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-16",
@@ -3292,7 +3292,8 @@
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-16",
-   "status": "active"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "44b55036ff9e": {
    "id": "44b55036ff9e",
@@ -9469,12 +9470,11 @@
    "url": "https://apply.workable.com/j/71033A2821",
    "source": "workable",
    "board": "blue-machines-ai",
-   "posted": "2026-11-26",
+   "posted": "2026-12-16",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
-   "status": "closed",
-   "closed_on": "2026-11-28"
+   "last_seen": "2026-12-16",
+   "status": "active"
   },
   "3db7c1116faf": {
    "id": "3db7c1116faf",
@@ -9590,7 +9590,8 @@
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-16",
-   "status": "active"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "0689baa3b136": {
    "id": "0689baa3b136",
@@ -10475,15 +10476,14 @@
    ],
    "eligibility": "6 months to 3 years of experience in IT Service Desk",
    "pay": "",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165930584",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167373304",
    "source": "smartrecruiters",
    "board": "NielsenIQ",
-   "posted": "2026-12-08",
+   "posted": "2026-12-16",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-14",
-   "status": "closed",
-   "closed_on": "2026-12-16"
+   "last_seen": "2026-12-16",
+   "status": "active"
   },
   "b427f2ad108c": {
    "id": "b427f2ad108c",
@@ -10625,7 +10625,8 @@
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-16",
-   "status": "active"
+   "status": "closed",
+   "closed_on": "2026-12-16"
   },
   "ccff333ed137": {
    "id": "ccff333ed137",
@@ -10850,6 +10851,61 @@
    "source": "workable",
    "board": "lokal-app",
    "posted": "2026-12-15",
+   "tagger": "gemini-3.5-flash-lite",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": "active"
+  },
+  "b1ab22dfbc91": {
+   "id": "b1ab22dfbc91",
+   "title": "Trust and Safety Operations Executive",
+   "original_title": "Trust & Safety Operations Executive",
+   "company": "Apna",
+   "location": "Bengaluru, Karnataka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "operations",
+   "role_label": "Operations & Strategy",
+   "type": "fulltime",
+   "type_label": "Full-time job",
+   "skills": [
+    "Content Moderation",
+    "Risk Management"
+   ],
+   "eligibility": "Bachelor’s degree or relevant diploma",
+   "pay": "",
+   "url": "https://apply.workable.com/j/B9721167E6",
+   "source": "workable",
+   "board": "apna",
+   "posted": "2026-12-16",
+   "tagger": "gemini-3.5-flash-lite",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "status": "active"
+  },
+  "285d7a1fcc11": {
+   "id": "285d7a1fcc11",
+   "title": "Hygiene Care Consultant",
+   "original_title": "Hygiene Care Consultant - Goa",
+   "company": "Rentokil Initial",
+   "location": "Mapusa, Goa, India",
+   "cities": [],
+   "role": "sales",
+   "role_label": "Sales & Business Dev",
+   "type": "fulltime",
+   "type_label": "Full-time job",
+   "skills": [
+    "MS Office",
+    "Sales",
+    "Cold Calling"
+   ],
+   "eligibility": "Any Graduate, Freshers or candidates with minimum 2 years experience",
+   "pay": "",
+   "url": "https://apply.workable.com/j/01682D866E",
+   "source": "workable",
+   "board": "rentokil-initial",
+   "posted": "2026-12-16",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
