@@ -52,7 +52,7 @@
    "posted": "2026-11-02",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "6510143dda79": {
@@ -103,7 +103,7 @@
    "posted": "2026-08-10",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b3ef172b729b": {
@@ -130,7 +130,7 @@
    "posted": "2026-05-04",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "f0c90c1d63d4": {
@@ -516,7 +516,7 @@
    "posted": "2026-11-13",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "108aab6c6911": {
@@ -619,7 +619,7 @@
    "posted": "2026-10-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "aa8fd61c87bc": {
@@ -644,7 +644,7 @@
    "posted": "2026-09-23",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "1e52c975eec7": {
@@ -669,7 +669,7 @@
    "posted": "2026-08-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "25739304b167": {
@@ -696,7 +696,7 @@
    "posted": "2026-12-16",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "de585830b2f4": {
@@ -753,7 +753,7 @@
    "posted": "2026-12-01",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b38866ee5548": {
@@ -783,7 +783,7 @@
    "posted": "2026-10-20",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "7e2286155406": {
@@ -813,7 +813,8 @@
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-18",
-   "status": "active"
+   "status": "closed",
+   "closed_on": "2026-12-19"
   },
   "60e89e821f75": {
    "id": "60e89e821f75",
@@ -843,7 +844,7 @@
    "posted": "2026-07-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "e1941eca377a": {
@@ -901,7 +902,8 @@
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
    "last_seen": "2026-12-18",
-   "status": "active"
+   "status": "closed",
+   "closed_on": "2026-12-19"
   },
   "1184f74c800c": {
    "id": "1184f74c800c",
@@ -929,7 +931,7 @@
    "posted": "2026-12-10",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "330b8ace4ad2": {
@@ -957,7 +959,7 @@
    "posted": "2026-04-22",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b82f7e14879d": {
@@ -1045,7 +1047,7 @@
    "posted": "2026-10-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "e32f8a972e7c": {
@@ -1414,13 +1416,13 @@
    "posted": "2026-11-04",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "da5adf255538": {
    "id": "da5adf255538",
    "title": "Software Engineer Intern",
-   "original_title": "Software Engineer (UI) - Winter Intern",
+   "original_title": "Software Engineer (CPD) - Winter Intern",
    "company": "Rubrik",
    "location": "Bangalore",
    "cities": [
@@ -1438,15 +1440,14 @@
    ],
    "eligibility": "2027 graduates of Circuital branches only, CGPA 8 and above",
    "pay": "",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
    "source": "greenhouse",
    "board": "rubrik",
-   "posted": "2026-11-26",
+   "posted": "2026-09-06",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-17",
-   "status": "closed",
-   "closed_on": "2026-12-18"
+   "last_seen": "2026-12-19",
+   "status": "active"
   },
   "b2e11cf90482": {
    "id": "b2e11cf90482",
@@ -1470,7 +1471,7 @@
    "posted": "2026-08-21",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "fc86f35dec70": {
@@ -1521,7 +1522,7 @@
    "posted": "2026-05-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "bbd8c0355a31": {
@@ -1572,7 +1573,7 @@
    "posted": "2026-10-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "6506517a35bf": {
@@ -1602,7 +1603,7 @@
    "posted": "2026-10-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "426452f5b439": {
@@ -1628,7 +1629,7 @@
    "posted": "2026-07-10",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "0b06214fdabe": {
@@ -1658,7 +1659,7 @@
    "posted": "2026-10-29",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "2fb49e5b1d00": {
@@ -1921,7 +1922,7 @@
    "posted": "2026-11-18",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "4398f2f8c0ad": {
@@ -2069,7 +2070,7 @@
    "posted": "2026-10-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "1406c81985f3": {
@@ -2224,7 +2225,7 @@
    "posted": "2026-10-12",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "47898cdad975": {
@@ -2339,7 +2340,7 @@
    "posted": "2026-07-07",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "bc96eed37f61": {
@@ -2368,7 +2369,7 @@
    "posted": "2026-01-08",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "39ccf206c559": {
@@ -2647,7 +2648,7 @@
    "posted": "2026-11-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "f02892b1ec49": {
@@ -2792,7 +2793,7 @@
    "posted": "2026-11-19",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "dff1e5d6234f": {
@@ -3059,7 +3060,7 @@
    "posted": "2026-07-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "43a513b40570": {
@@ -3119,7 +3120,7 @@
    "posted": "2026-08-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "bb0e1de51cad": {
@@ -3234,7 +3235,7 @@
    "posted": "2026-11-13",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "abc663daf0b4": {
@@ -3263,7 +3264,7 @@
    "posted": "2026-09-22",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "d033f08ddfdf": {
@@ -3292,7 +3293,7 @@
    "posted": "2026-12-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "44b55036ff9e": {
@@ -3732,7 +3733,7 @@
    "posted": "2026-01-07",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "42722fd7d0b3": {
@@ -3881,7 +3882,7 @@
    "posted": "2026-11-05",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "57e5a04265e1": {
@@ -4026,7 +4027,7 @@
    "posted": "2026-09-04",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "cec2158ae7f8": {
@@ -4053,7 +4054,7 @@
    "posted": "2026-08-18",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "5315330fa6ca": {
@@ -4110,7 +4111,7 @@
    "posted": "2026-08-11",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "695d57ceae7f": {
@@ -4226,7 +4227,7 @@
    "posted": "2026-11-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "3ff4ccb07569": {
@@ -4283,7 +4284,7 @@
    "posted": "2026-10-20",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "3f118fb6d045": {
@@ -4340,7 +4341,7 @@
    "posted": "2026-10-29",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "3e8bdf1b9484": {
@@ -4421,7 +4422,7 @@
    "posted": "2026-06-10",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "ff896f5c563a": {
@@ -4479,7 +4480,7 @@
    "posted": "2026-12-02",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "0bef2bef371e": {
@@ -4535,7 +4536,7 @@
    "posted": "2026-11-09",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "790f99515135": {
@@ -4560,7 +4561,7 @@
    "posted": "2026-11-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "06c009b2fdf8": {
@@ -4585,7 +4586,7 @@
    "posted": "2026-10-05",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b6162f558a33": {
@@ -4671,7 +4672,7 @@
    "posted": "2026-09-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "28a2c58c0eec": {
@@ -4728,7 +4729,7 @@
    "posted": "2026-09-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "bf5e71c91bef": {
@@ -4756,7 +4757,7 @@
    "posted": "2026-09-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "a3012aeb01c4": {
@@ -4785,7 +4786,7 @@
    "posted": "2026-03-12",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b97471da2f59": {
@@ -4814,7 +4815,7 @@
    "posted": "2026-10-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "8648191e377c": {
@@ -4897,7 +4898,7 @@
    "posted": "2026-11-04",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "254bea9d5f2d": {
@@ -5008,7 +5009,7 @@
    "posted": "2026-10-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "7c0a23b8536d": {
@@ -5037,7 +5038,7 @@
    "posted": "2026-09-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "6646de807e16": {
@@ -5066,7 +5067,7 @@
    "posted": "2026-09-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "f733474db5f4": {
@@ -5125,7 +5126,7 @@
    "posted": "2026-11-04",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "1dad59ed04d2": {
@@ -5153,7 +5154,7 @@
    "posted": "2026-09-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "51530e5525b4": {
@@ -5212,7 +5213,7 @@
    "posted": "2026-07-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "c47e0b7c01ac": {
@@ -5241,7 +5242,7 @@
    "posted": "2026-11-16",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b11cd5d066d3": {
@@ -5299,7 +5300,7 @@
    "posted": "2026-12-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "2a705946fa17": {
@@ -5448,7 +5449,7 @@
    "posted": "2026-11-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "c00dbcf08b06": {
@@ -5507,7 +5508,7 @@
    "posted": "2026-10-01",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "7f4bfab7f49f": {
@@ -5537,7 +5538,7 @@
    "posted": "2026-10-01",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "50220e41cb5c": {
@@ -5628,7 +5629,7 @@
    "posted": "2026-11-06",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "5c0433fe5389": {
@@ -5688,7 +5689,7 @@
    "posted": "2026-12-15",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "3971a86b86a0": {
@@ -5746,7 +5747,7 @@
    "posted": "2026-10-16",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "2b1fb345be10": {
@@ -5776,7 +5777,7 @@
    "posted": "2026-09-08",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "c0db378639d6": {
@@ -5897,7 +5898,7 @@
    "posted": "2025-07-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "5f9ab2676bdd": {
@@ -5926,7 +5927,7 @@
    "posted": "2026-05-19",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "8594f547248f": {
@@ -5956,7 +5957,7 @@
    "posted": "2025-12-19",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "0103b88333ef": {
@@ -6016,7 +6017,7 @@
    "posted": "2026-11-13",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "4d7a185099db": {
@@ -6045,7 +6046,7 @@
    "posted": "2026-06-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "f142ecaefebd": {
@@ -6073,7 +6074,7 @@
    "posted": "2026-07-01",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "9cda91387c30": {
@@ -6101,7 +6102,7 @@
    "posted": "2026-11-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "d047aa471fec": {
@@ -6130,7 +6131,7 @@
    "posted": "2026-02-10",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "8a3f71fd0885": {
@@ -6185,7 +6186,7 @@
    "posted": "2025-08-13",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "50a927a932a9": {
@@ -6214,7 +6215,7 @@
    "posted": "2025-10-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "8093f32f17e7": {
@@ -6241,7 +6242,7 @@
    "posted": "2025-12-04",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "118a86d4edcc": {
@@ -6268,7 +6269,7 @@
    "posted": "2026-04-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "bcf3f380d118": {
@@ -6322,7 +6323,7 @@
    "posted": "2025-10-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "82d4a17cde46": {
@@ -6349,7 +6350,7 @@
    "posted": "2026-04-09",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "035eca516471": {
@@ -6376,7 +6377,7 @@
    "posted": "2026-03-04",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b262617ae24e": {
@@ -6404,7 +6405,7 @@
    "posted": "2026-09-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "d60100cd4da5": {
@@ -6430,7 +6431,7 @@
    "posted": "2025-09-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "3eb58da20775": {
@@ -6456,7 +6457,7 @@
    "posted": "2025-10-31",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "6cb772da8ddb": {
@@ -6479,7 +6480,7 @@
    "posted": "2026-08-04",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "e9e6b44a69af": {
@@ -6505,7 +6506,7 @@
    "posted": "2026-11-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "5a7f89f73e87": {
@@ -6531,7 +6532,7 @@
    "posted": "2026-03-11",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "2740059bc23a": {
@@ -6554,7 +6555,7 @@
    "posted": "2026-08-25",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b0e5862f1989": {
@@ -6577,7 +6578,7 @@
    "posted": "2026-05-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "4dcd8f1a1e1f": {
@@ -6600,7 +6601,7 @@
    "posted": "2026-04-06",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "d97c292de53b": {
@@ -6631,7 +6632,7 @@
    "posted": "2026-10-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "196a8f30c587": {
@@ -6658,7 +6659,7 @@
    "posted": "2026-04-10",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "f9a8df53c983": {
@@ -6683,7 +6684,7 @@
    "posted": "2026-05-26",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "147f72387218": {
@@ -6708,7 +6709,7 @@
    "posted": "2026-10-12",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b2d7c8abe4c4": {
@@ -6733,7 +6734,7 @@
    "posted": "2026-11-16",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "8b8f05410256": {
@@ -6758,7 +6759,7 @@
    "posted": "2026-10-15",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "d0d310266bfa": {
@@ -6785,7 +6786,7 @@
    "posted": "2026-03-02",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "4eaff806d2eb": {
@@ -6811,7 +6812,7 @@
    "posted": "2025-12-04",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "2d7f4a5bfd66": {
@@ -6838,7 +6839,7 @@
    "posted": "2026-04-24",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "97b9e728d0da": {
@@ -6865,7 +6866,7 @@
    "posted": "2026-09-24",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b3ea875f10cc": {
@@ -6891,7 +6892,7 @@
    "posted": "2024-09-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "df5cf01e66a9": {
@@ -6918,7 +6919,7 @@
    "posted": "2026-10-19",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "942193263ad8": {
@@ -6945,7 +6946,7 @@
    "posted": "2026-02-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "06fb4991fad4": {
@@ -6974,7 +6975,7 @@
    "posted": "2026-02-24",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "934a1cf8c854": {
@@ -7003,7 +7004,7 @@
    "posted": "2026-09-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "f7c7b9a29a89": {
@@ -7030,7 +7031,7 @@
    "posted": "2025-12-02",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "66d9904fd0a1": {
@@ -7059,7 +7060,7 @@
    "posted": "2025-12-22",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "2d7e294339b6": {
@@ -7088,7 +7089,7 @@
    "posted": "2026-03-09",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "fcae325ddfa6": {
@@ -7115,7 +7116,7 @@
    "posted": "2026-10-22",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "04c2f6c45cb2": {
@@ -7142,7 +7143,7 @@
    "posted": "2026-04-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "fafe0a43fa5b": {
@@ -7169,7 +7170,7 @@
    "posted": "2025-10-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "5a1a532263b3": {
@@ -7224,7 +7225,7 @@
    "posted": "2026-04-10",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "501b792fbc7d": {
@@ -7279,7 +7280,7 @@
    "posted": "2026-10-29",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "f9be3397e41c": {
@@ -7308,7 +7309,7 @@
    "posted": "2025-08-26",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "057b736ae567": {
@@ -7335,7 +7336,7 @@
    "posted": "2026-03-10",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "12261b014463": {
@@ -7362,7 +7363,7 @@
    "posted": "2025-07-01",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "360e4d550ce5": {
@@ -7389,7 +7390,7 @@
    "posted": "2026-10-07",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "80c33c19d8f4": {
@@ -7416,7 +7417,7 @@
    "posted": "2026-09-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "643e89b190ab": {
@@ -7443,7 +7444,7 @@
    "posted": "2026-04-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "bfac59e79f08": {
@@ -7470,7 +7471,7 @@
    "posted": "2024-12-11",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "6af7b651f8ab": {
@@ -7497,7 +7498,7 @@
    "posted": "2025-11-06",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "4cf2ddf91f1a": {
@@ -7524,7 +7525,7 @@
    "posted": "2026-03-02",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "e2eb31b118e2": {
@@ -7551,7 +7552,7 @@
    "posted": "2026-04-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "54cbad32ffc5": {
@@ -7578,7 +7579,7 @@
    "posted": "2024-02-12",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "1907ffadc980": {
@@ -7607,7 +7608,7 @@
    "posted": "2026-07-13",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "c67dd9a90acd": {
@@ -7636,7 +7637,7 @@
    "posted": "2025-07-01",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "e25b49fe34fa": {
@@ -7662,7 +7663,7 @@
    "posted": "2026-07-01",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "69266e7d9edf": {
@@ -7690,7 +7691,7 @@
    "posted": "2026-10-26",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "8967ac268cf8": {
@@ -7719,7 +7720,7 @@
    "posted": "2025-09-05",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "8b2f20492ad9": {
@@ -7747,7 +7748,7 @@
    "posted": "2025-09-05",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "a783a2c03568": {
@@ -7802,7 +7803,7 @@
    "posted": "2026-06-22",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "a969740a8d52": {
@@ -7830,7 +7831,7 @@
    "posted": "2026-08-12",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "11492db9c4b8": {
@@ -7858,7 +7859,7 @@
    "posted": "2025-07-15",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "fd95ce5c6897": {
@@ -7884,7 +7885,7 @@
    "posted": "2025-09-02",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "7f27b3b49fec": {
@@ -7909,7 +7910,7 @@
    "posted": "2026-10-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "0c22bd0c1ec0": {
@@ -7938,7 +7939,7 @@
    "posted": "2026-09-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "2f56ea171a1d": {
@@ -7967,7 +7968,7 @@
    "posted": "2026-05-19",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "6b735927fe99": {
@@ -7992,7 +7993,7 @@
    "posted": "2026-03-06",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "1d10eaf577d7": {
@@ -8019,7 +8020,7 @@
    "posted": "2026-09-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "6c4f96570168": {
@@ -8128,7 +8129,7 @@
    "posted": "2025-09-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "ed5a53fd5e48": {
@@ -8211,7 +8212,7 @@
    "posted": "2026-10-13",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "066513a4040e": {
@@ -8262,7 +8263,7 @@
    "posted": "2026-10-21",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "c89eb54d7613": {
@@ -8316,7 +8317,7 @@
    "posted": "2026-10-26",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "e82e2d7bd9d3": {
@@ -8345,7 +8346,7 @@
    "posted": "2026-09-11",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "ad453ab36d4c": {
@@ -8375,7 +8376,7 @@
    "posted": "2026-08-24",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "aeca362d8f23": {
@@ -8404,7 +8405,7 @@
    "posted": "2026-06-16",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "2453bb608dba": {
@@ -8433,7 +8434,7 @@
    "posted": "2026-05-08",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "19d949627c79": {
@@ -8461,7 +8462,7 @@
    "posted": "2026-04-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "fa101a423abf": {
@@ -8490,7 +8491,7 @@
    "posted": "2026-05-08",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "e3ec7b69eb44": {
@@ -8518,7 +8519,7 @@
    "posted": "2026-06-13",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b83b96a78e71": {
@@ -8548,7 +8549,7 @@
    "posted": "2026-06-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "1a74a846af61": {
@@ -8576,7 +8577,7 @@
    "posted": "2026-11-12",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "dcbbd56257b1": {
@@ -8608,7 +8609,7 @@
    "posted": "2026-11-19",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "85007e87b099": {
@@ -8637,7 +8638,7 @@
    "posted": "2026-10-06",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "c1587bb6a45e": {
@@ -8666,7 +8667,7 @@
    "posted": "2026-09-07",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b884040c17dc": {
@@ -8695,7 +8696,7 @@
    "posted": "2026-07-22",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "82c41947234b": {
@@ -8724,7 +8725,7 @@
    "posted": "2026-12-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "73880d382649": {
@@ -8751,7 +8752,7 @@
    "posted": "2026-08-21",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "1cec2ce30f27": {
@@ -8810,7 +8811,7 @@
    "posted": "2026-10-26",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "c4753ef2ca98": {
@@ -8840,7 +8841,7 @@
    "posted": "2026-07-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "5c9211e8f432": {
@@ -8869,7 +8870,7 @@
    "posted": "2026-06-19",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "7800dc373dce": {
@@ -8896,7 +8897,7 @@
    "posted": "2026-04-16",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "43ab97a0bab4": {
@@ -8958,7 +8959,7 @@
    "posted": "2026-11-07",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "0a22b5f684fe": {
@@ -8989,7 +8990,7 @@
    "posted": "2026-08-04",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "081dac89ad4f": {
@@ -9048,7 +9049,7 @@
    "posted": "2026-07-30",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "f4fc586ef15a": {
@@ -9100,7 +9101,7 @@
    "posted": "2026-12-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "2dd12832e008": {
@@ -9311,7 +9312,7 @@
    "posted": "2026-11-25",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "be1ecec5b221": {
@@ -9365,7 +9366,7 @@
    "posted": "2026-12-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "517c50c65ce5": {
@@ -9394,7 +9395,7 @@
    "posted": "2026-12-11",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "3a162ea8bb92": {
@@ -9422,7 +9423,7 @@
    "posted": "2026-12-01",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "e6db1d2b7ea9": {
@@ -9450,7 +9451,7 @@
    "posted": "2026-11-23",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "2a5e0508bc1d": {
@@ -9510,7 +9511,7 @@
    "posted": "2026-11-26",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "83b57942b964": {
@@ -9716,7 +9717,7 @@
    "posted": "2026-11-27",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "e622d790caba": {
@@ -9745,7 +9746,7 @@
    "posted": "2026-11-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "f94cbf696d30": {
@@ -9774,7 +9775,7 @@
    "posted": "2026-11-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "df9d84b4edb8": {
@@ -9799,7 +9800,7 @@
    "posted": "2026-11-28",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "d4744763a20e": {
@@ -9853,7 +9854,7 @@
    "posted": "2026-11-26",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "1cfbeac9fba1": {
@@ -9939,7 +9940,7 @@
    "posted": "2026-03-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "515220741234": {
@@ -10000,7 +10001,7 @@
    "posted": "2026-12-01",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "c0fd61aa60cb": {
@@ -10030,7 +10031,7 @@
    "posted": "2026-12-11",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "659eae96ac28": {
@@ -10089,7 +10090,7 @@
    "posted": "2026-12-02",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "e85df4a8c07d": {
@@ -10148,7 +10149,7 @@
    "posted": "2026-12-02",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "dc986fbe21e9": {
@@ -10178,7 +10179,7 @@
    "posted": "2026-12-02",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "121994bd3c09": {
@@ -10229,7 +10230,7 @@
    "posted": "2026-12-03",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "6d1b268a4186": {
@@ -10318,7 +10319,7 @@
    "posted": "2024-05-17",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "780fc9693cc2": {
@@ -10432,7 +10433,7 @@
    "posted": "2026-12-07",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "c0bc2b49aa52": {
@@ -10461,7 +10462,7 @@
    "posted": "2026-12-09",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "9607be34976c": {
@@ -10514,7 +10515,7 @@
    "posted": "2026-12-08",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "29a0f264da1e": {
@@ -10545,7 +10546,7 @@
    "posted": "2026-12-07",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "47fbade1ea56": {
@@ -10575,7 +10576,7 @@
    "posted": "2026-12-08",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "580e1d4d8578": {
@@ -10604,7 +10605,7 @@
    "posted": "2026-12-10",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "899dbd88049c": {
@@ -10663,7 +10664,7 @@
    "posted": "2026-12-04",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "acee3c3f500b": {
@@ -10692,7 +10693,7 @@
    "posted": "2026-12-10",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "63f42a9836e0": {
@@ -10721,7 +10722,7 @@
    "posted": "2026-12-11",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b53ab6e18c9a": {
@@ -10748,7 +10749,7 @@
    "posted": "2026-12-10",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "550115e9f007": {
@@ -10777,7 +10778,7 @@
    "posted": "2026-12-12",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "45d86d705cc8": {
@@ -10805,7 +10806,7 @@
    "posted": "2026-12-14",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "d5533a14a4cc": {
@@ -10834,7 +10835,7 @@
    "posted": "2026-12-15",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "5715e27b5e7e": {
@@ -10862,7 +10863,7 @@
    "posted": "2026-12-15",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "b1ab22dfbc91": {
@@ -10890,7 +10891,7 @@
    "posted": "2026-12-16",
    "tagger": "gemini-3.5-flash-lite",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "status": "active"
   },
   "285d7a1fcc11": {
@@ -10920,6 +10921,65 @@
    "last_seen": "2026-12-17",
    "status": "closed",
    "closed_on": "2026-12-18"
+  },
+  "b0de78f26387": {
+   "id": "b0de78f26387",
+   "title": "Business Growth Intern",
+   "original_title": "Intern - Business Growth(Broking) - Paytm Money",
+   "company": "Paytm",
+   "location": "Mumbai, Maharashtra; Bangalore, Karnataka",
+   "cities": [
+    "Mumbai",
+    "Bengaluru"
+   ],
+   "role": "operations",
+   "role_label": "Operations & Strategy",
+   "type": "internship",
+   "type_label": "Internship",
+   "skills": [
+    "Business Development",
+    "Market Research",
+    "Cross-functional Teams"
+   ],
+   "eligibility": "MBA graduates or candidates currently pursuing an MBA.",
+   "pay": "",
+   "url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba",
+   "source": "lever",
+   "board": "paytm",
+   "posted": "2026-12-18",
+   "tagger": "gemini-3.5-flash-lite",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "status": "active"
+  },
+  "e1408314a0e9": {
+   "id": "e1408314a0e9",
+   "title": "Operations Analyst",
+   "original_title": "Operations Analyst, OTC Derivative Settlements & Investigations",
+   "company": "Delta Capita",
+   "location": "Bengaluru, Karnātaka, India",
+   "cities": [
+    "Bengaluru"
+   ],
+   "role": "finance",
+   "role_label": "Finance & Accounting",
+   "type": "fulltime",
+   "type_label": "Full-time job",
+   "skills": [
+    "Derivative Ops",
+    "Finance",
+    "Accounting"
+   ],
+   "eligibility": "Degree in accounting/finance/management/business administration with minimum Fresher/1year of experience in Derivative Ops.",
+   "pay": "",
+   "url": "https://careersdeltacapita.recruitee.com/o/operations-analyst-otc-derivative-settlements-investigations",
+   "source": "recruitee",
+   "board": "careersdeltacapita",
+   "posted": "2026-12-18",
+   "tagger": "gemini-3.5-flash-lite",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "status": "active"
   }
  }
 }
