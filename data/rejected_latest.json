@@ -959,83 +959,6 @@
   "reason": "senior title"
  },
  {
-  "title": "Enterprise Account Executive",
-  "company": "Enterpret",
-  "location": "New York, San Francisco (Remote)",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/7506079003",
-  "reason": "not in India"
- },
- {
-  "title": "Executive Business Partner",
-  "company": "Enterpret",
-  "location": "New York (In-Office / Hybrid)",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/7825608003",
-  "reason": "not in India"
- },
- {
-  "title": "[Founder's Office] Chief of Staff to the CEO",
-  "company": "Enterpret",
-  "location": "New York",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/7811480003",
-  "reason": "not in India"
- },
- {
-  "title": "GTM Engineer, Growth",
-  "company": "Enterpret",
-  "location": "New York",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/8215308003",
-  "reason": "not in India"
- },
- {
-  "title": "Member of Technical Staff, Platform",
-  "company": "Enterpret",
-  "location": "Bengaluru, Onsite",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/7915008003",
-  "reason": "senior title"
- },
- {
-  "title": "Mid-Market Account Executive",
-  "company": "Enterpret",
-  "location": "New York (Hybrid)",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/7506077003",
-  "reason": "not in India"
- },
- {
-  "title": "Senior Product Marketing Manager, Growth",
-  "company": "Enterpret",
-  "location": "Remote, United States ",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/8041929003",
-  "reason": "not in India"
- },
- {
-  "title": "Staff Database Engineer, ClickHouse",
-  "company": "Enterpret",
-  "location": "Bengaluru, Onsite",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/8200143003",
-  "reason": "senior title"
- },
- {
-  "title": "Staff Software Engineer, Platform",
-  "company": "Enterpret",
-  "location": "Bengaluru, Onsite",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/7915246003",
-  "reason": "senior title"
- },
- {
-  "title": "Strategic Account Director",
-  "company": "Enterpret",
-  "location": "New York, San Francisco, Remote",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/7823811003",
-  "reason": "not in India"
- },
- {
-  "title": "Strategic Customer Success Manager",
-  "company": "Enterpret",
-  "location": "New York City",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/7822480003",
-  "reason": "not in India"
- },
- {
   "title": "Associate Product Manager ",
   "company": "FourKites",
   "location": "Chicago, IL or Remote, USA",
@@ -4525,14 +4448,14 @@
   "title": "Account Executive, AI Sales",
   "company": "Stripe",
   "location": "San Francisco, CA",
-  "url": "https://stripe.com/jobs/search?gh_jid=8138044",
+  "url": "https://stripe.com/jobs/search?gh_jid=8332467",
   "reason": "not in India"
  },
  {
   "title": "Account Executive, AI Sales",
   "company": "Stripe",
   "location": "San Francisco, CA",
-  "url": "https://stripe.com/jobs/search?gh_jid=8332467",
+  "url": "https://stripe.com/jobs/search?gh_jid=8138044",
   "reason": "not in India"
  },
  {
@@ -4629,15 +4552,15 @@
  {
   "title": "Account Executive, Enterprise (Grower)",
   "company": "Stripe",
-  "location": "Chicago",
-  "url": "https://stripe.com/jobs/search?gh_jid=8470912",
+  "location": "US-New York, US-Chicago",
+  "url": "https://stripe.com/jobs/search?gh_jid=7993151",
   "reason": "not in India"
  },
  {
   "title": "Account Executive, Enterprise (Grower)",
   "company": "Stripe",
-  "location": "US-New York, US-Chicago",
-  "url": "https://stripe.com/jobs/search?gh_jid=7993151",
+  "location": "Chicago",
+  "url": "https://stripe.com/jobs/search?gh_jid=8470912",
   "reason": "not in India"
  },
  {
@@ -4944,15 +4867,15 @@
  {
   "title": "Account Executive Product - Fraud & Risk ",
   "company": "Stripe",
-  "location": "Chicago, Seattle, NYC, San Francisco, Remote ",
-  "url": "https://stripe.com/jobs/search?gh_jid=8181024",
+  "location": "London OR Dublin",
+  "url": "https://stripe.com/jobs/search?gh_jid=8271657",
   "reason": "not in India"
  },
  {
   "title": "Account Executive Product - Fraud & Risk ",
   "company": "Stripe",
-  "location": "London OR Dublin",
-  "url": "https://stripe.com/jobs/search?gh_jid=8271657",
+  "location": "Chicago, Seattle, NYC, San Francisco, Remote ",
+  "url": "https://stripe.com/jobs/search?gh_jid=8181024",
   "reason": "not in India"
  },
  {
@@ -5147,15 +5070,15 @@
  {
   "title": "Account Executive, SMB Hunter",
   "company": "Stripe",
-  "location": "Sydney Or Mebourne",
-  "url": "https://stripe.com/jobs/search?gh_jid=8330808",
+  "location": "Chicago",
+  "url": "https://stripe.com/jobs/search?gh_jid=8287918",
   "reason": "not in India"
  },
  {
   "title": "Account Executive, SMB Hunter",
   "company": "Stripe",
-  "location": "Chicago",
-  "url": "https://stripe.com/jobs/search?gh_jid=8287918",
+  "location": "Sydney Or Mebourne",
+  "url": "https://stripe.com/jobs/search?gh_jid=8330808",
   "reason": "not in India"
  },
  {
@@ -5301,8 +5224,8 @@
  {
   "title": "Account Executive, Velocity Platforms (Hunter)",
   "company": "Stripe",
-  "location": "Chicago, IL; New York, NY; San Francisco, CA",
-  "url": "https://stripe.com/jobs/search?gh_jid=8267839",
+  "location": "New York, NY",
+  "url": "https://stripe.com/jobs/search?gh_jid=8304836",
   "reason": "not in India"
  },
  {
@@ -5315,15 +5238,15 @@
  {
   "title": "Account Executive, Velocity Platforms (Hunter)",
   "company": "Stripe",
-  "location": "New York, NY",
-  "url": "https://stripe.com/jobs/search?gh_jid=8304836",
+  "location": "Chicago, IL",
+  "url": "https://stripe.com/jobs/search?gh_jid=8267841",
   "reason": "not in India"
  },
  {
   "title": "Account Executive, Velocity Platforms (Hunter)",
   "company": "Stripe",
-  "location": "Chicago, IL",
-  "url": "https://stripe.com/jobs/search?gh_jid=8267841",
+  "location": "Chicago, IL; New York, NY; San Francisco, CA",
+  "url": "https://stripe.com/jobs/search?gh_jid=8267839",
   "reason": "not in India"
  },
  {
@@ -5357,15 +5280,15 @@
  {
   "title": "Administrative Coordinator",
   "company": "Stripe",
-  "location": "Dublin, IE",
-  "url": "https://stripe.com/jobs/search?gh_jid=8442867",
+  "location": "Mexico City",
+  "url": "https://stripe.com/jobs/search?gh_jid=8435332",
   "reason": "not in India"
  },
  {
   "title": "Administrative Coordinator",
   "company": "Stripe",
-  "location": "Mexico City",
-  "url": "https://stripe.com/jobs/search?gh_jid=8435332",
+  "location": "Dublin, IE",
+  "url": "https://stripe.com/jobs/search?gh_jid=8442867",
   "reason": "not in India"
  },
  {
@@ -5686,15 +5609,15 @@
  {
   "title": "Customer Success Manager",
   "company": "Stripe",
-  "location": "Chicago, IL; Atlanta, GA",
-  "url": "https://stripe.com/jobs/search?gh_jid=6558993",
+  "location": "Sydney",
+  "url": "https://stripe.com/jobs/search?gh_jid=8352148",
   "reason": "not in India"
  },
  {
   "title": "Customer Success Manager",
   "company": "Stripe",
-  "location": "Sydney",
-  "url": "https://stripe.com/jobs/search?gh_jid=8352148",
+  "location": "Chicago, IL; Atlanta, GA",
+  "url": "https://stripe.com/jobs/search?gh_jid=6558993",
   "reason": "not in India"
  },
  {
@@ -5728,15 +5651,15 @@
  {
   "title": "Customer Success Manager (French-speaking)",
   "company": "Stripe",
-  "location": "London",
-  "url": "https://stripe.com/jobs/search?gh_jid=8469387",
+  "location": "Dublin",
+  "url": "https://stripe.com/jobs/search?gh_jid=8469389",
   "reason": "not in India"
  },
  {
   "title": "Customer Success Manager (French-speaking)",
   "company": "Stripe",
-  "location": "Dublin",
-  "url": "https://stripe.com/jobs/search?gh_jid=8469389",
+  "location": "London",
+  "url": "https://stripe.com/jobs/search?gh_jid=8469387",
   "reason": "not in India"
  },
  {
@@ -5756,29 +5679,15 @@
  {
   "title": "Customer Success Manager, Revenue Suite",
   "company": "Stripe",
-  "location": "Chicago",
-  "url": "https://stripe.com/jobs/search?gh_jid=8237366",
-  "reason": "not in India"
- },
- {
-  "title": "Customer Success Manager, Revenue Suite",
-  "company": "Stripe",
   "location": "San Francisco, CA; Chicago, IL; Seattle, WA; New York, NY ",
   "url": "https://stripe.com/jobs/search?gh_jid=8052814",
   "reason": "not in India"
  },
  {
-  "title": "Customer Support Specialist, Clerky",
+  "title": "Customer Success Manager, Revenue Suite",
   "company": "Stripe",
-  "location": "Canada",
-  "url": "https://stripe.com/jobs/search?gh_jid=8275558",
-  "reason": "not in India"
- },
- {
-  "title": "Data Analyst",
-  "company": "Stripe",
-  "location": "US",
-  "url": "https://stripe.com/jobs/search?gh_jid=5601881",
+  "location": "Chicago",
+  "url": "https://stripe.com/jobs/search?gh_jid=8237366",
   "reason": "not in India"
  },
  {
@@ -5786,6 +5695,13 @@
   "company": "Stripe",
   "location": "Canada",
   "url": "https://stripe.com/jobs/search?gh_jid=5416444",
+  "reason": "not in India"
+ },
+ {
+  "title": "Data Analyst",
+  "company": "Stripe",
+  "location": "US",
+  "url": "https://stripe.com/jobs/search?gh_jid=5601881",
   "reason": "not in India"
  },
  {
@@ -5819,15 +5735,15 @@
  {
   "title": "Deal Pricing",
   "company": "Stripe",
-  "location": "US-Remote",
-  "url": "https://stripe.com/jobs/search?gh_jid=8387820",
+  "location": "Mexico City",
+  "url": "https://stripe.com/jobs/search?gh_jid=7998031",
   "reason": "not in India"
  },
  {
   "title": "Deal Pricing",
   "company": "Stripe",
-  "location": "Mexico City",
-  "url": "https://stripe.com/jobs/search?gh_jid=7998031",
+  "location": "US-Remote",
+  "url": "https://stripe.com/jobs/search?gh_jid=8387820",
   "reason": "not in India"
  },
  {
@@ -5861,15 +5777,15 @@
  {
   "title": "Deal Strategist",
   "company": "Stripe",
-  "location": "Singapore",
-  "url": "https://stripe.com/jobs/search?gh_jid=8473601",
+  "location": "Dublin/London",
+  "url": "https://stripe.com/jobs/search?gh_jid=8396168",
   "reason": "not in India"
  },
  {
   "title": "Deal Strategist",
   "company": "Stripe",
-  "location": "Dublin/London",
-  "url": "https://stripe.com/jobs/search?gh_jid=8396168",
+  "location": "Singapore",
+  "url": "https://stripe.com/jobs/search?gh_jid=8473601",
   "reason": "not in India"
  },
  {
@@ -6387,14 +6303,14 @@
   "title": "Full Stack Engineer, Enterprise Engineering",
   "company": "Stripe",
   "location": "N/A",
-  "url": "https://stripe.com/jobs/search?gh_jid=8214618",
+  "url": "https://stripe.com/jobs/search?gh_jid=8214616",
   "reason": "not in India"
  },
  {
   "title": "Full Stack Engineer, Enterprise Engineering",
   "company": "Stripe",
   "location": "N/A",
-  "url": "https://stripe.com/jobs/search?gh_jid=8214616",
+  "url": "https://stripe.com/jobs/search?gh_jid=8214618",
   "reason": "not in India"
  },
  {
@@ -6750,15 +6666,15 @@
  {
   "title": "Integration Engineer",
   "company": "Stripe",
-  "location": "Mexico City, MX",
-  "url": "https://stripe.com/jobs/search?gh_jid=8203966",
+  "location": "Dublin",
+  "url": "https://stripe.com/jobs/search?gh_jid=8267102",
   "reason": "not in India"
  },
  {
   "title": "Integration Engineer",
   "company": "Stripe",
-  "location": "Dublin",
-  "url": "https://stripe.com/jobs/search?gh_jid=8267102",
+  "location": "Mexico City, MX",
+  "url": "https://stripe.com/jobs/search?gh_jid=8203966",
   "reason": "not in India"
  },
  {
@@ -6834,15 +6750,15 @@
  {
   "title": "Integration Reliability Engineer, Technical Operations",
   "company": "Stripe",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8360332",
+  "location": "Singapore",
+  "url": "https://stripe.com/jobs/search?gh_jid=8186445",
   "reason": "not in India"
  },
  {
   "title": "Integration Reliability Engineer, Technical Operations",
   "company": "Stripe",
-  "location": "Singapore",
-  "url": "https://stripe.com/jobs/search?gh_jid=8186445",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8360332",
   "reason": "not in India"
  },
  {
@@ -7023,15 +6939,15 @@
  {
   "title": "Manager, Sales Development",
   "company": "Stripe",
-  "location": "Chicago, Illinois",
-  "url": "https://stripe.com/jobs/search?gh_jid=7896538",
+  "location": "Singapore",
+  "url": "https://stripe.com/jobs/search?gh_jid=8350106",
   "reason": "not in India"
  },
  {
   "title": "Manager, Sales Development",
   "company": "Stripe",
-  "location": "Singapore",
-  "url": "https://stripe.com/jobs/search?gh_jid=8350106",
+  "location": "Chicago, Illinois",
+  "url": "https://stripe.com/jobs/search?gh_jid=7896538",
   "reason": "not in India"
  },
  {
@@ -7142,15 +7058,15 @@
  {
   "title": "Master's Machine Learning Engineer, Intern",
   "company": "Stripe",
-  "location": "San Francisco, New York City, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
   "reason": "not in India"
  },
  {
   "title": "Master's Machine Learning Engineer, Intern",
   "company": "Stripe",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+  "location": "San Francisco, New York City, Seattle",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
   "reason": "not in India"
  },
  {
@@ -7366,15 +7282,15 @@
  {
   "title": "Payments Performance Strategist",
   "company": "Stripe",
-  "location": "Dublin",
-  "url": "https://stripe.com/jobs/search?gh_jid=8405746",
+  "location": "London",
+  "url": "https://stripe.com/jobs/search?gh_jid=8405752",
   "reason": "not in India"
  },
  {
   "title": "Payments Performance Strategist",
   "company": "Stripe",
-  "location": "London",
-  "url": "https://stripe.com/jobs/search?gh_jid=8405752",
+  "location": "Dublin",
+  "url": "https://stripe.com/jobs/search?gh_jid=8405746",
   "reason": "not in India"
  },
  {
@@ -7513,15 +7429,15 @@
  {
   "title": "Product Designer, Revenue",
   "company": "Stripe",
-  "location": "US / Canada",
-  "url": "https://stripe.com/jobs/search?gh_jid=8448104",
+  "location": "United States",
+  "url": "https://stripe.com/jobs/search?gh_jid=8485545",
   "reason": "not in India"
  },
  {
   "title": "Product Designer, Revenue",
   "company": "Stripe",
-  "location": "United States",
-  "url": "https://stripe.com/jobs/search?gh_jid=8485545",
+  "location": "US / Canada",
+  "url": "https://stripe.com/jobs/search?gh_jid=8448104",
   "reason": "not in India"
  },
  {
@@ -7541,15 +7457,15 @@
  {
   "title": "Product Design Intern",
   "company": "Stripe",
-  "location": "San Francisco, Seattle, New York City",
-  "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8332683",
   "reason": "not in India"
  },
  {
   "title": "Product Design Intern",
   "company": "Stripe",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+  "location": "San Francisco, Seattle, New York City",
+  "url": "https://stripe.com/jobs/search?gh_jid=8332681",
   "reason": "not in India"
  },
  {
@@ -7688,15 +7604,15 @@
  {
   "title": "Product Manager, Payment Methods, EMEA",
   "company": "Stripe",
-  "location": "London",
-  "url": "https://stripe.com/jobs/search?gh_jid=8384780",
+  "location": "Dublin",
+  "url": "https://stripe.com/jobs/search?gh_jid=8406995",
   "reason": "not in India"
  },
  {
   "title": "Product Manager, Payment Methods, EMEA",
   "company": "Stripe",
-  "location": "Dublin",
-  "url": "https://stripe.com/jobs/search?gh_jid=8406995",
+  "location": "London",
+  "url": "https://stripe.com/jobs/search?gh_jid=8384780",
   "reason": "not in India"
  },
  {
@@ -7933,15 +7849,15 @@
  {
   "title": "Recruiting Scheduler",
   "company": "Stripe",
-  "location": "Singapore",
-  "url": "https://stripe.com/jobs/search?gh_jid=8301264",
+  "location": "Chicago",
+  "url": "https://stripe.com/jobs/search?gh_jid=8351504",
   "reason": "not in India"
  },
  {
   "title": "Recruiting Scheduler",
   "company": "Stripe",
-  "location": "Chicago",
-  "url": "https://stripe.com/jobs/search?gh_jid=8351504",
+  "location": "Singapore",
+  "url": "https://stripe.com/jobs/search?gh_jid=8301264",
   "reason": "not in India"
  },
  {
@@ -8087,15 +8003,15 @@
  {
   "title": "Sales Manager, Billing",
   "company": "Stripe",
-  "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
-  "url": "https://stripe.com/jobs/search?gh_jid=8326189",
+  "location": "New York, San Francisco, Chicago, Seattle",
+  "url": "https://stripe.com/jobs/search?gh_jid=8156998",
   "reason": "not in India"
  },
  {
   "title": "Sales Manager, Billing",
   "company": "Stripe",
-  "location": "New York, San Francisco, Chicago, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8156998",
+  "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
+  "url": "https://stripe.com/jobs/search?gh_jid=8326189",
   "reason": "not in India"
  },
  {
@@ -8339,15 +8255,15 @@
  {
   "title": "Senior Staff Product Manager, Risk",
   "company": "Stripe",
-  "location": "Dublin",
-  "url": "https://stripe.com/jobs/search?gh_jid=8264005",
+  "location": "London",
+  "url": "https://stripe.com/jobs/search?gh_jid=8273741",
   "reason": "not in India"
  },
  {
   "title": "Senior Staff Product Manager, Risk",
   "company": "Stripe",
-  "location": "London",
-  "url": "https://stripe.com/jobs/search?gh_jid=8273741",
+  "location": "Dublin",
+  "url": "https://stripe.com/jobs/search?gh_jid=8264005",
   "reason": "not in India"
  },
  {
@@ -8479,22 +8395,15 @@
  {
   "title": "Software Engineer, New Grad",
   "company": "Stripe",
-  "location": "San Francisco, Seattle, New York",
-  "url": "https://stripe.com/jobs/search?gh_jid=8128744",
-  "reason": "not in India"
- },
- {
-  "title": "Software Engineer, New Grad",
-  "company": "Stripe",
-  "location": "Taiwan",
-  "url": "https://stripe.com/jobs/search?gh_jid=8202299",
-  "reason": "not in India"
- },
- {
-  "title": "Software Engineer, New Grad",
-  "company": "Stripe",
   "location": "Bucharest",
   "url": "https://stripe.com/jobs/search?gh_jid=8130922",
+  "reason": "not in India"
+ },
+ {
+  "title": "Software Engineer, New Grad",
+  "company": "Stripe",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
   "reason": "not in India"
  },
  {
@@ -8507,8 +8416,15 @@
  {
   "title": "Software Engineer, New Grad",
   "company": "Stripe",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
+  "location": "San Francisco, Seattle, New York",
+  "url": "https://stripe.com/jobs/search?gh_jid=8128744",
+  "reason": "not in India"
+ },
+ {
+  "title": "Software Engineer, New Grad",
+  "company": "Stripe",
+  "location": "Taiwan",
+  "url": "https://stripe.com/jobs/search?gh_jid=8202299",
   "reason": "not in India"
  },
  {
@@ -8606,14 +8522,14 @@
   "title": "Solutions Architect, Canada",
   "company": "Stripe",
   "location": "Toronto, Canada",
-  "url": "https://stripe.com/jobs/search?gh_jid=8477562",
+  "url": "https://stripe.com/jobs/search?gh_jid=8477560",
   "reason": "not in India"
  },
  {
   "title": "Solutions Architect, Canada",
   "company": "Stripe",
   "location": "Toronto, Canada",
-  "url": "https://stripe.com/jobs/search?gh_jid=8477560",
+  "url": "https://stripe.com/jobs/search?gh_jid=8477562",
   "reason": "not in India"
  },
  {
@@ -9067,6 +8983,20 @@
  {
   "title": "Staff Security Engineer, Abuse Control",
   "company": "Stripe",
+  "location": "London",
+  "url": "https://stripe.com/jobs/search?gh_jid=8211180",
+  "reason": "not in India"
+ },
+ {
+  "title": "Staff Security Engineer, Abuse Control",
+  "company": "Stripe",
+  "location": "Berlin",
+  "url": "https://stripe.com/jobs/search?gh_jid=8356916",
+  "reason": "not in India"
+ },
+ {
+  "title": "Staff Security Engineer, Abuse Control",
+  "company": "Stripe",
   "location": "Bucharest",
   "url": "https://stripe.com/jobs/search?gh_jid=8356912",
   "reason": "not in India"
@@ -9083,20 +9013,6 @@
   "company": "Stripe",
   "location": "Barcelona",
   "url": "https://stripe.com/jobs/search?gh_jid=8356917",
-  "reason": "not in India"
- },
- {
-  "title": "Staff Security Engineer, Abuse Control",
-  "company": "Stripe",
-  "location": "Berlin",
-  "url": "https://stripe.com/jobs/search?gh_jid=8356916",
-  "reason": "not in India"
- },
- {
-  "title": "Staff Security Engineer, Abuse Control",
-  "company": "Stripe",
-  "location": "London",
-  "url": "https://stripe.com/jobs/search?gh_jid=8211180",
   "reason": "not in India"
  },
  {
@@ -9305,15 +9221,15 @@
  {
   "title": "Technical Account Manager",
   "company": "Stripe",
-  "location": "Sydney",
-  "url": "https://stripe.com/jobs/search?gh_jid=8384777",
+  "location": "San Francisco",
+  "url": "https://stripe.com/jobs/search?gh_jid=8160699",
   "reason": "not in India"
  },
  {
   "title": "Technical Account Manager",
   "company": "Stripe",
-  "location": "San Francisco",
-  "url": "https://stripe.com/jobs/search?gh_jid=8160699",
+  "location": "Sydney",
+  "url": "https://stripe.com/jobs/search?gh_jid=8384777",
   "reason": "not in India"
  },
  {
@@ -9403,15 +9319,15 @@
  {
   "title": "Technical Recruiter (Fixed Term Contract)",
   "company": "Stripe",
-  "location": "SF, SEA, NYC, CHI, ATL",
-  "url": "https://stripe.com/jobs/search?gh_jid=8154525",
+  "location": "TOR",
+  "url": "https://stripe.com/jobs/search?gh_jid=8163183",
   "reason": "not in India"
  },
  {
   "title": "Technical Recruiter (Fixed Term Contract)",
   "company": "Stripe",
-  "location": "TOR",
-  "url": "https://stripe.com/jobs/search?gh_jid=8163183",
+  "location": "SF, SEA, NYC, CHI, ATL",
+  "url": "https://stripe.com/jobs/search?gh_jid=8154525",
   "reason": "not in India"
  },
  {
@@ -9424,13 +9340,6 @@
  {
   "title": "Technical Solutions Engineer",
   "company": "Stripe",
-  "location": "Seattle, WA, Remote-US",
-  "url": "https://stripe.com/jobs/search?gh_jid=7377101",
-  "reason": "not in India"
- },
- {
-  "title": "Technical Solutions Engineer",
-  "company": "Stripe",
   "location": "Singapore",
   "url": "https://stripe.com/jobs/search?gh_jid=8368656",
   "reason": "not in India"
@@ -9438,15 +9347,22 @@
  {
   "title": "Technical Solutions Engineer",
   "company": "Stripe",
-  "location": "Chicago, IL, Seattle, WA",
-  "url": "https://stripe.com/jobs/search?gh_jid=7919030",
+  "location": "Remote - US",
+  "url": "https://stripe.com/jobs/search?gh_jid=7917880",
   "reason": "not in India"
  },
  {
   "title": "Technical Solutions Engineer",
   "company": "Stripe",
-  "location": "Remote - US",
-  "url": "https://stripe.com/jobs/search?gh_jid=7917880",
+  "location": "Seattle, WA, Remote-US",
+  "url": "https://stripe.com/jobs/search?gh_jid=7377101",
+  "reason": "not in India"
+ },
+ {
+  "title": "Technical Solutions Engineer",
+  "company": "Stripe",
+  "location": "Chicago, IL, Seattle, WA",
+  "url": "https://stripe.com/jobs/search?gh_jid=7919030",
   "reason": "not in India"
  },
  {
@@ -17502,6 +17418,13 @@
  {
   "title": "Compliance, International Investigations Associate",
   "company": "Coinbase",
+  "location": "Remote - Luxembourg",
+  "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720",
+  "reason": "not in India"
+ },
+ {
+  "title": "Compliance, International Investigations Associate",
+  "company": "Coinbase",
   "location": "Remote - Ireland",
   "url": "https://www.coinbase.com/careers/positions/8382718?gh_jid=8382718",
   "reason": "not in India"
@@ -17511,13 +17434,6 @@
   "company": "Coinbase",
   "location": "Remote - UK",
   "url": "https://www.coinbase.com/careers/positions/8224726?gh_jid=8224726",
-  "reason": "not in India"
- },
- {
-  "title": "Compliance, International Investigations Associate",
-  "company": "Coinbase",
-  "location": "Remote - Luxembourg",
-  "url": "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720",
   "reason": "not in India"
  },
  {
@@ -17615,7 +17531,7 @@
   "title": "Customer Support Specialist ll",
   "company": "Coinbase",
   "location": "Manila, Philippines",
-  "url": "https://www.coinbase.com/careers/positions/8337029?gh_jid=8337029",
+  "url": "https://www.coinbase.com/careers/positions/8346064?gh_jid=8346064",
   "reason": "not in India"
  },
  {
@@ -17629,7 +17545,7 @@
   "title": "Customer Support Specialist ll",
   "company": "Coinbase",
   "location": "Manila, Philippines",
-  "url": "https://www.coinbase.com/careers/positions/8346064?gh_jid=8346064",
+  "url": "https://www.coinbase.com/careers/positions/8337029?gh_jid=8337029",
   "reason": "not in India"
  },
  {
@@ -17733,15 +17649,15 @@
  {
   "title": "Inbound Specialist II, Premium & Wealth",
   "company": "Coinbase",
-  "location": "Remote - Singapore",
-  "url": "https://www.coinbase.com/careers/positions/8348533?gh_jid=8348533",
+  "location": "Charlotte, NC",
+  "url": "https://www.coinbase.com/careers/positions/8499597?gh_jid=8499597",
   "reason": "not in India"
  },
  {
   "title": "Inbound Specialist II, Premium & Wealth",
   "company": "Coinbase",
-  "location": "Charlotte, NC",
-  "url": "https://www.coinbase.com/careers/positions/8499597?gh_jid=8499597",
+  "location": "Remote - Singapore",
+  "url": "https://www.coinbase.com/careers/positions/8348533?gh_jid=8348533",
   "reason": "not in India"
  },
  {
@@ -17992,15 +17908,15 @@
  {
   "title": "Risk & Monitoring Analyst III",
   "company": "Coinbase",
-  "location": "Remote - USA",
-  "url": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037",
+  "location": "Remote - UK",
+  "url": "https://www.coinbase.com/careers/positions/8147699?gh_jid=8147699",
   "reason": "not in India"
  },
  {
   "title": "Risk & Monitoring Analyst III",
   "company": "Coinbase",
-  "location": "Remote - UK",
-  "url": "https://www.coinbase.com/careers/positions/8147699?gh_jid=8147699",
+  "location": "Remote - USA",
+  "url": "https://www.coinbase.com/careers/positions/8418037?gh_jid=8418037",
   "reason": "not in India"
  },
  {
@@ -18057,13 +17973,6 @@
   "company": "Coinbase",
   "location": "London, UK",
   "url": "https://www.coinbase.com/careers/positions/8289798?gh_jid=8289798",
-  "reason": "not in India"
- },
- {
-  "title": "Senior Compliance Associate",
-  "company": "Coinbase",
-  "location": "Hybrid - Luxembourg",
-  "url": "https://www.coinbase.com/careers/positions/7611263?gh_jid=7611263",
   "reason": "not in India"
  },
  {
@@ -18307,6 +18216,13 @@
  {
   "title": "Senior Software Engineer",
   "company": "Coinbase",
+  "location": "Remote - Brazil",
+  "url": "https://www.coinbase.com/careers/positions/8368072?gh_jid=8368072",
+  "reason": "not in India"
+ },
+ {
+  "title": "Senior Software Engineer",
+  "company": "Coinbase",
   "location": "Remote - USA",
   "url": "https://www.coinbase.com/careers/positions/8304034?gh_jid=8304034",
   "reason": "not in India"
@@ -18316,13 +18232,6 @@
   "company": "Coinbase",
   "location": "Berlin, Germany",
   "url": "https://www.coinbase.com/careers/positions/8443257?gh_jid=8443257",
-  "reason": "not in India"
- },
- {
-  "title": "Senior Software Engineer",
-  "company": "Coinbase",
-  "location": "Remote - Brazil",
-  "url": "https://www.coinbase.com/careers/positions/8368072?gh_jid=8368072",
   "reason": "not in India"
  },
  {
@@ -18440,15 +18349,15 @@
  {
   "title": "Senior Software Engineer, Native Mobile",
   "company": "Coinbase",
-  "location": "Remote - USA",
-  "url": "https://www.coinbase.com/careers/positions/8241724?gh_jid=8241724",
+  "location": "Remote - Brazil",
+  "url": "https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053",
   "reason": "not in India"
  },
  {
   "title": "Senior Software Engineer, Native Mobile",
   "company": "Coinbase",
-  "location": "Remote - Brazil",
-  "url": "https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053",
+  "location": "Remote - USA",
+  "url": "https://www.coinbase.com/careers/positions/8241724?gh_jid=8241724",
   "reason": "not in India"
  },
  {
@@ -18769,15 +18678,15 @@
  {
   "title": "Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)",
   "company": "Coinbase",
-  "location": "Remote - USA",
-  "url": "https://www.coinbase.com/careers/positions/8356850?gh_jid=8356850",
+  "location": "Remote - Canada",
+  "url": "https://www.coinbase.com/careers/positions/8359446?gh_jid=8359446",
   "reason": "not in India"
  },
  {
   "title": "Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)",
   "company": "Coinbase",
-  "location": "Remote - Canada",
-  "url": "https://www.coinbase.com/careers/positions/8359446?gh_jid=8359446",
+  "location": "Remote - USA",
+  "url": "https://www.coinbase.com/careers/positions/8356850?gh_jid=8356850",
   "reason": "not in India"
  },
  {
@@ -21842,15 +21751,15 @@
  {
   "title": "Business Development Representative ",
   "company": "GitLab",
-  "location": "Remote, Ireland; Remote, Spain; Remote, United Kingdom",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8532274002",
+  "location": "Remote, North America",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002",
   "reason": "not in India"
  },
  {
   "title": "Business Development Representative ",
   "company": "GitLab",
-  "location": "Remote, North America",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002",
+  "location": "Remote, Ireland; Remote, Spain; Remote, United Kingdom",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8532274002",
   "reason": "not in India"
  },
  {
@@ -21934,14 +21843,14 @@
   "title": "Community & Belonging Partner",
   "company": "GitLab",
   "location": "Remote",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
   "reason": "not in India"
  },
  {
   "title": "Community & Belonging Partner",
   "company": "GitLab",
   "location": "Remote",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976375002",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
   "reason": "not in India"
  },
  {
@@ -21963,13 +21872,6 @@
   "company": "GitLab",
   "location": "Remote, United States",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8920912002",
-  "reason": "not in India"
- },
- {
-  "title": "Customer Success Architect",
-  "company": "GitLab",
-  "location": "Remote, United States",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002",
   "reason": "not in India"
  },
  {
@@ -22185,15 +22087,15 @@
  {
   "title": "Intermediate Backend Engineer",
   "company": "GitLab",
-  "location": "Remote, Canada; Remote, United States",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+  "location": "Remote, United Kingdom",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
   "reason": "not in India"
  },
  {
   "title": "Intermediate Backend Engineer",
   "company": "GitLab",
-  "location": "Remote, United Kingdom",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955470002",
+  "location": "Remote, Canada; Remote, United States",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
   "reason": "not in India"
  },
  {
@@ -22540,13 +22442,6 @@
   "reason": "not in India"
  },
  {
-  "title": "Renewals Manager, Public Sector",
-  "company": "GitLab",
-  "location": "Remote, United States",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8929514002",
-  "reason": "not in India"
- },
- {
   "title": "Revenue Technology Manager ",
   "company": "GitLab",
   "location": "Remote, United States",
@@ -22634,6 +22529,13 @@
   "title": "Senior Backend Engineer",
   "company": "GitLab",
   "location": "Remote, Poland",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8979358002",
+  "reason": "not in India"
+ },
+ {
+  "title": "Senior Backend Engineer",
+  "company": "GitLab",
+  "location": "Remote, Poland",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8955480002",
   "reason": "not in India"
  },
@@ -22642,13 +22544,6 @@
   "company": "GitLab",
   "location": "Remote, United States",
   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002",
-  "reason": "not in India"
- },
- {
-  "title": "Senior Backend Engineer",
-  "company": "GitLab",
-  "location": "Remote, Poland",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8979358002",
   "reason": "not in India"
  },
  {
@@ -23004,8 +22899,8 @@
  {
   "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
   "company": "GitLab",
-  "location": "Remote, Canada",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002",
+  "location": "Remote, United States",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8932489002",
   "reason": "not in India"
  },
  {
@@ -23018,8 +22913,8 @@
  {
   "title": "Senior Staff SRE, Architecture Engineering: Hosted Runners",
   "company": "GitLab",
-  "location": "Remote, United States",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8932489002",
+  "location": "Remote, Canada",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973240002",
   "reason": "not in India"
  },
  {
@@ -23032,16 +22927,16 @@
  {
   "title": "Senior Support Engineer",
   "company": "GitLab",
-  "location": "Remote, South Korea",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002",
-  "reason": "not in India"
+  "location": "Bangalore, India",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692874002",
+  "reason": "senior title"
  },
  {
   "title": "Senior Support Engineer",
   "company": "GitLab",
-  "location": "Bangalore, India",
-  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692874002",
-  "reason": "senior title"
+  "location": "Remote, South Korea",
+  "url": "https://job-boards.greenhouse.io/gitlab/jobs/8692880002",
+  "reason": "not in India"
  },
  {
   "title": "Senior TA Operations Specialist",
@@ -25475,15 +25370,15 @@
  {
   "title": "Account Development Representative - Canada",
   "company": "Samsara",
-  "location": "Remote - Canada; Remote - Ontario; Remote - Quebec; Remote - Toronto",
-  "url": "https://www.samsara.com/company/careers/roles/8207928?gh_jid=8207928",
+  "location": "Canada; Remote - Canada; Remote - Quebec; Remote - Toronto",
+  "url": "https://www.samsara.com/company/careers/roles/8332753?gh_jid=8332753",
   "reason": "not in India"
  },
  {
   "title": "Account Development Representative - Canada",
   "company": "Samsara",
-  "location": "Canada; Remote - Canada; Remote - Quebec; Remote - Toronto",
-  "url": "https://www.samsara.com/company/careers/roles/8332753?gh_jid=8332753",
+  "location": "Remote - Canada; Remote - Ontario; Remote - Quebec; Remote - Toronto",
+  "url": "https://www.samsara.com/company/careers/roles/8207928?gh_jid=8207928",
   "reason": "not in India"
  },
  {
@@ -25497,14 +25392,14 @@
   "title": "Account Development Representative II - Atlanta",
   "company": "Samsara",
   "location": "Atlanta, Georgia, United States",
-  "url": "https://www.samsara.com/company/careers/roles/8319771?gh_jid=8319771",
+  "url": "https://www.samsara.com/company/careers/roles/8325046?gh_jid=8325046",
   "reason": "not in India"
  },
  {
   "title": "Account Development Representative II - Atlanta",
   "company": "Samsara",
   "location": "Atlanta, Georgia, United States",
-  "url": "https://www.samsara.com/company/careers/roles/8325046?gh_jid=8325046",
+  "url": "https://www.samsara.com/company/careers/roles/8319771?gh_jid=8319771",
   "reason": "not in India"
  },
  {
@@ -25517,15 +25412,15 @@
  {
   "title": "Account Development Representative II - Phoenix",
   "company": "Samsara",
-  "location": "Phoenix, Arizona, United States",
-  "url": "https://www.samsara.com/company/careers/roles/8325045?gh_jid=8325045",
+  "location": "Remote - AZ",
+  "url": "https://www.samsara.com/company/careers/roles/8325349?gh_jid=8325349",
   "reason": "not in India"
  },
  {
   "title": "Account Development Representative II - Phoenix",
   "company": "Samsara",
-  "location": "Remote - AZ",
-  "url": "https://www.samsara.com/company/careers/roles/8325349?gh_jid=8325349",
+  "location": "Phoenix, Arizona, United States",
+  "url": "https://www.samsara.com/company/careers/roles/8325045?gh_jid=8325045",
   "reason": "not in India"
  },
  {
@@ -25559,13 +25454,6 @@
  {
   "title": "Account Executive, Commercial ( West)",
   "company": "Samsara",
-  "location": "Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/8162025?gh_jid=8162025",
-  "reason": "not in India"
- },
- {
-  "title": "Account Executive, Commercial ( West)",
-  "company": "Samsara",
   "location": "Remote - CO; Remote - GA; Remote - UT",
   "url": "https://www.samsara.com/company/careers/roles/8331538?gh_jid=8331538",
   "reason": "not in India"
@@ -25573,8 +25461,22 @@
  {
   "title": "Account Executive, Commercial ( West)",
   "company": "Samsara",
+  "location": "Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/8162025?gh_jid=8162025",
+  "reason": "not in India"
+ },
+ {
+  "title": "Account Executive, Commercial ( West)",
+  "company": "Samsara",
   "location": "Remote - AZ; Remote - CA",
   "url": "https://www.samsara.com/company/careers/roles/8162024?gh_jid=8162024",
+  "reason": "not in India"
+ },
+ {
+  "title": "Account Executive, Mid-Market - DACH",
+  "company": "Samsara",
+  "location": "Remote - Germany",
+  "url": "https://www.samsara.com/company/careers/roles/8395384?gh_jid=8395384",
   "reason": "not in India"
  },
  {
@@ -25587,15 +25489,15 @@
  {
   "title": "Account Executive, Mid Market (Midwest)",
   "company": "Samsara",
-  "location": "Remote - OH",
-  "url": "https://www.samsara.com/company/careers/roles/8319788?gh_jid=8319788",
+  "location": "Remote - IA; Remote - NE",
+  "url": "https://www.samsara.com/company/careers/roles/8304638?gh_jid=8304638",
   "reason": "not in India"
  },
  {
   "title": "Account Executive, Mid Market (Midwest)",
   "company": "Samsara",
-  "location": "Remote - IA; Remote - NE",
-  "url": "https://www.samsara.com/company/careers/roles/8304638?gh_jid=8304638",
+  "location": "Remote - OH",
+  "url": "https://www.samsara.com/company/careers/roles/8319788?gh_jid=8319788",
   "reason": "not in India"
  },
  {
@@ -25608,8 +25510,8 @@
  {
   "title": "Account Executive, Mid Market (Northeast)",
   "company": "Samsara",
-  "location": "Remote - CT; Remote - NH",
-  "url": "https://www.samsara.com/company/careers/roles/8304572?gh_jid=8304572",
+  "location": "Remote - MA; Remote - RI",
+  "url": "https://www.samsara.com/company/careers/roles/8304547?gh_jid=8304547",
   "reason": "not in India"
  },
  {
@@ -25622,15 +25524,15 @@
  {
   "title": "Account Executive, Mid Market (Northeast)",
   "company": "Samsara",
-  "location": "Remote - MA; Remote - RI",
-  "url": "https://www.samsara.com/company/careers/roles/8304547?gh_jid=8304547",
+  "location": "Remote - DC; Remote - MD",
+  "url": "https://www.samsara.com/company/careers/roles/8304559?gh_jid=8304559",
   "reason": "not in India"
  },
  {
   "title": "Account Executive, Mid Market (Northeast)",
   "company": "Samsara",
-  "location": "Remote - DC; Remote - MD",
-  "url": "https://www.samsara.com/company/careers/roles/8304559?gh_jid=8304559",
+  "location": "Remote - CT; Remote - NH",
+  "url": "https://www.samsara.com/company/careers/roles/8304572?gh_jid=8304572",
   "reason": "not in India"
  },
  {
@@ -25657,13 +25559,6 @@
  {
   "title": "Account Executive, Mid Market (Southeast)",
   "company": "Samsara",
-  "location": "Atlanta, Georgia, United States; Remote - SC",
-  "url": "https://www.samsara.com/company/careers/roles/8304486?gh_jid=8304486",
-  "reason": "not in India"
- },
- {
-  "title": "Account Executive, Mid Market (Southeast)",
-  "company": "Samsara",
   "location": "Remote - FL; Remote - NC",
   "url": "https://www.samsara.com/company/careers/roles/8304491?gh_jid=8304491",
   "reason": "not in India"
@@ -25671,8 +25566,36 @@
  {
   "title": "Account Executive, Mid Market (Southeast)",
   "company": "Samsara",
+  "location": "Atlanta, Georgia, United States; Remote - SC",
+  "url": "https://www.samsara.com/company/careers/roles/8304486?gh_jid=8304486",
+  "reason": "not in India"
+ },
+ {
+  "title": "Account Executive, Mid Market (Southeast)",
+  "company": "Samsara",
   "location": "Remote - US",
   "url": "https://www.samsara.com/company/careers/roles/7609156?gh_jid=7609156",
+  "reason": "not in India"
+ },
+ {
+  "title": "Account Executive, Mid Market (TOLA)",
+  "company": "Samsara",
+  "location": "Remote - AL; Remote - MO",
+  "url": "https://www.samsara.com/company/careers/roles/8304206?gh_jid=8304206",
+  "reason": "not in India"
+ },
+ {
+  "title": "Account Executive, Mid Market (TOLA)",
+  "company": "Samsara",
+  "location": "Remote - TX; Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/7608969?gh_jid=7608969",
+  "reason": "not in India"
+ },
+ {
+  "title": "Account Executive, Mid Market (TOLA)",
+  "company": "Samsara",
+  "location": "Remote - Houston",
+  "url": "https://www.samsara.com/company/careers/roles/8304217?gh_jid=8304217",
   "reason": "not in India"
  },
  {
@@ -25690,31 +25613,17 @@
   "reason": "not in India"
  },
  {
-  "title": "Account Executive, Mid Market (TOLA)",
+  "title": "Account Executive, Mid Market (West)",
   "company": "Samsara",
-  "location": "Remote - AL; Remote - MO",
-  "url": "https://www.samsara.com/company/careers/roles/8304206?gh_jid=8304206",
-  "reason": "not in India"
- },
- {
-  "title": "Account Executive, Mid Market (TOLA)",
-  "company": "Samsara",
-  "location": "Remote - Houston",
-  "url": "https://www.samsara.com/company/careers/roles/8304217?gh_jid=8304217",
-  "reason": "not in India"
- },
- {
-  "title": "Account Executive, Mid Market (TOLA)",
-  "company": "Samsara",
-  "location": "Remote - TX; Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/7608969?gh_jid=7608969",
+  "location": "Phoenix, Arizona, United States",
+  "url": "https://www.samsara.com/company/careers/roles/8319797?gh_jid=8319797",
   "reason": "not in India"
  },
  {
   "title": "Account Executive, Mid Market (West)",
   "company": "Samsara",
-  "location": "Remote - CA",
-  "url": "https://www.samsara.com/company/careers/roles/8304388?gh_jid=8304388",
+  "location": "Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/7609057?gh_jid=7609057",
   "reason": "not in India"
  },
  {
@@ -25734,22 +25643,15 @@
  {
   "title": "Account Executive, Mid Market (West)",
   "company": "Samsara",
+  "location": "Remote - CA",
+  "url": "https://www.samsara.com/company/careers/roles/8304388?gh_jid=8304388",
+  "reason": "not in India"
+ },
+ {
+  "title": "Account Executive, Mid Market (West)",
+  "company": "Samsara",
   "location": "Remote - Denver; Remote - Seattle",
   "url": "https://www.samsara.com/company/careers/roles/8304430?gh_jid=8304430",
-  "reason": "not in India"
- },
- {
-  "title": "Account Executive, Mid Market (West)",
-  "company": "Samsara",
-  "location": "Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/7609057?gh_jid=7609057",
-  "reason": "not in India"
- },
- {
-  "title": "Account Executive, Mid Market (West)",
-  "company": "Samsara",
-  "location": "Phoenix, Arizona, United States",
-  "url": "https://www.samsara.com/company/careers/roles/8319797?gh_jid=8319797",
   "reason": "not in India"
  },
  {
@@ -25757,6 +25659,13 @@
   "company": "Samsara",
   "location": "Remote - Mexico",
   "url": "https://www.samsara.com/company/careers/roles/8359068?gh_jid=8359068",
+  "reason": "not in India"
+ },
+ {
+  "title": "Account Validation Specialist (CDMX)",
+  "company": "Samsara",
+  "location": "CDMX3; Mexico",
+  "url": "https://www.samsara.com/company/careers/roles/8397804?gh_jid=8397804",
   "reason": "not in India"
  },
  {
@@ -25860,15 +25769,15 @@
  {
   "title": "Core Enterprise Account Executive Midwest",
   "company": "Samsara",
-  "location": "Remote - OH; Remote - OK",
-  "url": "https://www.samsara.com/company/careers/roles/8325433?gh_jid=8325433",
+  "location": "Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/8099250?gh_jid=8099250",
   "reason": "not in India"
  },
  {
   "title": "Core Enterprise Account Executive Midwest",
   "company": "Samsara",
-  "location": "Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/8099250?gh_jid=8099250",
+  "location": "Remote - OH; Remote - OK",
+  "url": "https://www.samsara.com/company/careers/roles/8325433?gh_jid=8325433",
   "reason": "not in India"
  },
  {
@@ -25965,15 +25874,15 @@
  {
   "title": "Customer Success Account Manager, Digital - German",
   "company": "Samsara",
-  "location": "Remote - Germany",
-  "url": "https://www.samsara.com/company/careers/roles/8417008?gh_jid=8417008",
+  "location": "Remote - UK",
+  "url": "https://www.samsara.com/company/careers/roles/8353162?gh_jid=8353162",
   "reason": "not in India"
  },
  {
   "title": "Customer Success Account Manager, Digital - German",
   "company": "Samsara",
-  "location": "Remote - UK",
-  "url": "https://www.samsara.com/company/careers/roles/8353162?gh_jid=8353162",
+  "location": "Remote - Germany",
+  "url": "https://www.samsara.com/company/careers/roles/8417008?gh_jid=8417008",
   "reason": "not in India"
  },
  {
@@ -25986,15 +25895,15 @@
  {
   "title": "Customer Success Account Manager, Mid-Market - German",
   "company": "Samsara",
-  "location": "Remote - UK",
-  "url": "https://www.samsara.com/company/careers/roles/8353146?gh_jid=8353146",
+  "location": "Remote - Germany",
+  "url": "https://www.samsara.com/company/careers/roles/8417005?gh_jid=8417005",
   "reason": "not in India"
  },
  {
   "title": "Customer Success Account Manager, Mid-Market - German",
   "company": "Samsara",
-  "location": "Remote - Germany",
-  "url": "https://www.samsara.com/company/careers/roles/8417005?gh_jid=8417005",
+  "location": "Remote - UK",
+  "url": "https://www.samsara.com/company/careers/roles/8353146?gh_jid=8353146",
   "reason": "not in India"
  },
  {
@@ -26077,15 +25986,15 @@
  {
   "title": "Enterprise Account Executive",
   "company": "Samsara",
-  "location": "Remote - TX; Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/8170578?gh_jid=8170578",
+  "location": "San Francisco, CA, United States",
+  "url": "https://www.samsara.com/company/careers/roles/8042135?gh_jid=8042135",
   "reason": "not in India"
  },
  {
   "title": "Enterprise Account Executive",
   "company": "Samsara",
-  "location": "San Francisco, CA, United States",
-  "url": "https://www.samsara.com/company/careers/roles/8042135?gh_jid=8042135",
+  "location": "Remote - TX; Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/8170578?gh_jid=8170578",
   "reason": "not in India"
  },
  {
@@ -26385,15 +26294,15 @@
  {
   "title": "Manager II, Software Engineering",
   "company": "Samsara",
-  "location": "Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/8180693?gh_jid=8180693",
+  "location": "Remote - Canada",
+  "url": "https://www.samsara.com/company/careers/roles/8376044?gh_jid=8376044",
   "reason": "not in India"
  },
  {
   "title": "Manager II, Software Engineering",
   "company": "Samsara",
-  "location": "Remote - Canada",
-  "url": "https://www.samsara.com/company/careers/roles/8376044?gh_jid=8376044",
+  "location": "Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/8180693?gh_jid=8180693",
   "reason": "not in India"
  },
  {
@@ -26413,8 +26322,8 @@
  {
   "title": "Manager, Mid Market (Central)",
   "company": "Samsara",
-  "location": "Remote - MI; Remote - MN; Remote - NE; Remote - OK",
-  "url": "https://www.samsara.com/company/careers/roles/8319740?gh_jid=8319740",
+  "location": "Remote - IL; Remote - TX",
+  "url": "https://www.samsara.com/company/careers/roles/8325448?gh_jid=8325448",
   "reason": "not in India"
  },
  {
@@ -26427,8 +26336,8 @@
  {
   "title": "Manager, Mid Market (Central)",
   "company": "Samsara",
-  "location": "Remote - IL; Remote - TX",
-  "url": "https://www.samsara.com/company/careers/roles/8325448?gh_jid=8325448",
+  "location": "Remote - MI; Remote - MN; Remote - NE; Remote - OK",
+  "url": "https://www.samsara.com/company/careers/roles/8319740?gh_jid=8319740",
   "reason": "not in India"
  },
  {
@@ -26441,15 +26350,15 @@
  {
   "title": "Manager, Mid Market (East)",
   "company": "Samsara",
-  "location": "Remote - FL; Remote - GA; Remote - NY; Remote - PA",
-  "url": "https://www.samsara.com/company/careers/roles/8319768?gh_jid=8319768",
+  "location": "Remote - FL; Remote - MA; Remote - MD; Remote - NC; Remote - NY; Remote - PA",
+  "url": "https://www.samsara.com/company/careers/roles/8325459?gh_jid=8325459",
   "reason": "not in India"
  },
  {
   "title": "Manager, Mid Market (East)",
   "company": "Samsara",
-  "location": "Remote - FL; Remote - MA; Remote - MD; Remote - NC; Remote - NY; Remote - PA",
-  "url": "https://www.samsara.com/company/careers/roles/8325459?gh_jid=8325459",
+  "location": "Remote - FL; Remote - GA; Remote - NY; Remote - PA",
+  "url": "https://www.samsara.com/company/careers/roles/8319768?gh_jid=8319768",
   "reason": "not in India"
  },
  {
@@ -26462,15 +26371,15 @@
  {
   "title": "Manager, Mid Market (West)",
   "company": "Samsara",
-  "location": "Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/8132385?gh_jid=8132385",
+  "location": "Remote - AZ; Remote - CA; Remote - CO; Remote - NM; Remote - NV; Remote - UT",
+  "url": "https://www.samsara.com/company/careers/roles/8325473?gh_jid=8325473",
   "reason": "not in India"
  },
  {
   "title": "Manager, Mid Market (West)",
   "company": "Samsara",
-  "location": "Remote - AZ; Remote - CA; Remote - CO; Remote - NM; Remote - NV; Remote - UT",
-  "url": "https://www.samsara.com/company/careers/roles/8325473?gh_jid=8325473",
+  "location": "Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/8132385?gh_jid=8132385",
   "reason": "not in India"
  },
  {
@@ -26495,6 +26404,13 @@
   "reason": "not in India"
  },
  {
+  "title": "Mid Market Account Executive - Benelux",
+  "company": "Samsara",
+  "location": "Remote - Netherlands",
+  "url": "https://www.samsara.com/company/careers/roles/8264539?gh_jid=8264539",
+  "reason": "not in India"
+ },
+ {
   "title": " Mid-Market Account Executive - Canada",
   "company": "Samsara",
   "location": "Remote - Canada",
@@ -26516,10 +26432,17 @@
   "reason": "not in India"
  },
  {
-  "title": "(New Grad) Account Development Representative II - Atlanta",
+  "title": "Mid-Market Account Executive - UK&I",
   "company": "Samsara",
-  "location": "Atlanta, Georgia, United States",
-  "url": "https://www.samsara.com/company/careers/roles/8094373?gh_jid=8094373",
+  "location": "London, England, United Kingdom",
+  "url": "https://www.samsara.com/company/careers/roles/8358996?gh_jid=8358996",
+  "reason": "not in India"
+ },
+ {
+  "title": "Mid-Market Sales Engineer",
+  "company": "Samsara",
+  "location": "Remote - UK",
+  "url": "https://www.samsara.com/company/careers/roles/8433469?gh_jid=8433469",
   "reason": "not in India"
  },
  {
@@ -26533,7 +26456,21 @@
   "title": "(New Grad) Account Development Representative II - Atlanta",
   "company": "Samsara",
   "location": "Atlanta, Georgia, United States",
+  "url": "https://www.samsara.com/company/careers/roles/8094373?gh_jid=8094373",
+  "reason": "not in India"
+ },
+ {
+  "title": "(New Grad) Account Development Representative II - Atlanta",
+  "company": "Samsara",
+  "location": "Atlanta, Georgia, United States",
   "url": "https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055",
+  "reason": "not in India"
+ },
+ {
+  "title": "(New Grad) Account Development Representative II - Phoenix",
+  "company": "Samsara",
+  "location": "Phoenix, Arizona, United States",
+  "url": "https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356",
   "reason": "not in India"
  },
  {
@@ -26548,13 +26485,6 @@
   "company": "Samsara",
   "location": "Phoenix, Arizona, United States",
   "url": "https://www.samsara.com/company/careers/roles/8094371?gh_jid=8094371",
-  "reason": "not in India"
- },
- {
-  "title": "(New Grad) Account Development Representative II - Phoenix",
-  "company": "Samsara",
-  "location": "Phoenix, Arizona, United States",
-  "url": "https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356",
   "reason": "not in India"
  },
  {
@@ -26616,13 +26546,6 @@
  {
   "title": "Public Sector Major Account Executive",
   "company": "Samsara",
-  "location": "Remote - AZ; Remote - CA; Remote - NY; Remote - TX",
-  "url": "https://www.samsara.com/company/careers/roles/8325481?gh_jid=8325481",
-  "reason": "not in India"
- },
- {
-  "title": "Public Sector Major Account Executive",
-  "company": "Samsara",
   "location": "Remote - CA; Remote - FL; Remote - OH; Remote - TX",
   "url": "https://www.samsara.com/company/careers/roles/8325483?gh_jid=8325483",
   "reason": "not in India"
@@ -26632,6 +26555,13 @@
   "company": "Samsara",
   "location": "Remote - US",
   "url": "https://www.samsara.com/company/careers/roles/7612978?gh_jid=7612978",
+  "reason": "not in India"
+ },
+ {
+  "title": "Public Sector Major Account Executive",
+  "company": "Samsara",
+  "location": "Remote - AZ; Remote - CA; Remote - NY; Remote - TX",
+  "url": "https://www.samsara.com/company/careers/roles/8325481?gh_jid=8325481",
   "reason": "not in India"
  },
  {
@@ -26646,6 +26576,13 @@
   "company": "Samsara",
   "location": "Remote - US",
   "url": "https://www.samsara.com/company/careers/roles/8498772?gh_jid=8498772",
+  "reason": "not in India"
+ },
+ {
+  "title": "Regional Sales Director, Enterprise Select",
+  "company": "Samsara",
+  "location": "Remote - Mexico",
+  "url": "https://www.samsara.com/company/careers/roles/8433321?gh_jid=8433321",
   "reason": "not in India"
  },
  {
@@ -26733,6 +26670,13 @@
   "reason": "not in India"
  },
  {
+  "title": "Sales Engineer, SE Desk- Mexico",
+  "company": "Samsara",
+  "location": "Remote - Mexico",
+  "url": "https://www.samsara.com/company/careers/roles/8353148?gh_jid=8353148",
+  "reason": "not in India"
+ },
+ {
   "title": "Sales Engineer, SE Desk - Mid West",
   "company": "Samsara",
   "location": "Remote - ME; Remote - NH; Remote - PA; Remote - VT",
@@ -26770,22 +26714,22 @@
  {
   "title": "Sales Operations Manager",
   "company": "Samsara",
-  "location": "Remote - AZ; Remote - FL; Remote - GA; Remote - PA; Remote - TX",
-  "url": "https://www.samsara.com/company/careers/roles/7555217?gh_jid=7555217",
-  "reason": "not in India"
- },
- {
-  "title": "Sales Operations Manager",
-  "company": "Samsara",
   "location": "Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle",
   "url": "https://www.samsara.com/company/careers/roles/8053880?gh_jid=8053880",
   "reason": "not in India"
  },
  {
-  "title": "Select Major Account Executive (CST)",
+  "title": "Sales Operations Manager",
   "company": "Samsara",
-  "location": "Remote - Chicago; Remote - IA; Remote - MI",
-  "url": "https://www.samsara.com/company/careers/roles/7818248?gh_jid=7818248",
+  "location": "Remote - AZ; Remote - FL; Remote - GA; Remote - PA; Remote - TX",
+  "url": "https://www.samsara.com/company/careers/roles/7555217?gh_jid=7555217",
+  "reason": "not in India"
+ },
+ {
+  "title": "Scaled Implementation Consultant, Canada",
+  "company": "Samsara",
+  "location": "Remote - Toronto",
+  "url": "https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922",
   "reason": "not in India"
  },
  {
@@ -26793,6 +26737,13 @@
   "company": "Samsara",
   "location": "Remote - GA; Remote - OH; Remote - TX; Remote - WI",
   "url": "https://www.samsara.com/company/careers/roles/8325440?gh_jid=8325440",
+  "reason": "not in India"
+ },
+ {
+  "title": "Select Major Account Executive (CST)",
+  "company": "Samsara",
+  "location": "Remote - Chicago; Remote - IA; Remote - MI",
+  "url": "https://www.samsara.com/company/careers/roles/7818248?gh_jid=7818248",
   "reason": "not in India"
  },
  {
@@ -26896,15 +26847,15 @@
  {
   "title": "Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI)",
   "company": "Samsara",
-  "location": "Remote - Canada",
-  "url": "https://www.samsara.com/company/careers/roles/8387002?gh_jid=8387002",
+  "location": "Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911",
   "reason": "not in India"
  },
  {
   "title": "Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI)",
   "company": "Samsara",
-  "location": "Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/8374911?gh_jid=8374911",
+  "location": "Remote - Canada",
+  "url": "https://www.samsara.com/company/careers/roles/8387002?gh_jid=8387002",
   "reason": "not in India"
  },
  {
@@ -26992,13 +26943,6 @@
   "reason": "not in India"
  },
  {
-  "title": "Senior Software Engineer I",
-  "company": "Samsara",
-  "location": "Remote - Toronto",
-  "url": "https://www.samsara.com/company/careers/roles/8364980?gh_jid=8364980",
-  "reason": "not in India"
- },
- {
   "title": "Senior Software Engineer II",
   "company": "Samsara",
   "location": "Remote - SF Bay Area",
@@ -27022,15 +26966,15 @@
  {
   "title": "Senior Software Engineer II - Infrastructure",
   "company": "Samsara",
-  "location": "Remote - Canada",
-  "url": "https://www.samsara.com/company/careers/roles/7997916?gh_jid=7997916",
+  "location": "Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/7892022?gh_jid=7892022",
   "reason": "not in India"
  },
  {
   "title": "Senior Software Engineer II - Infrastructure",
   "company": "Samsara",
-  "location": "Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/7892022?gh_jid=7892022",
+  "location": "Remote - Canada",
+  "url": "https://www.samsara.com/company/careers/roles/7997916?gh_jid=7997916",
   "reason": "not in India"
  },
  {
@@ -27106,8 +27050,8 @@
  {
   "title": "Specialist Seller - Connected Maintenance - Public Sector",
   "company": "Samsara",
-  "location": "Remote - NY",
-  "url": "https://www.samsara.com/company/careers/roles/7961186?gh_jid=7961186",
+  "location": "Atlanta, Georgia, United States",
+  "url": "https://www.samsara.com/company/careers/roles/7961458?gh_jid=7961458",
   "reason": "not in India"
  },
  {
@@ -27120,15 +27064,8 @@
  {
   "title": "Specialist Seller - Connected Maintenance - Public Sector",
   "company": "Samsara",
-  "location": "Atlanta, Georgia, United States",
-  "url": "https://www.samsara.com/company/careers/roles/7961458?gh_jid=7961458",
-  "reason": "not in India"
- },
- {
-  "title": "Specialist Seller - Connected Maintenance - Public Sector",
-  "company": "Samsara",
-  "location": "Remote - TX",
-  "url": "https://www.samsara.com/company/careers/roles/7961459?gh_jid=7961459",
+  "location": "Remote - NY",
+  "url": "https://www.samsara.com/company/careers/roles/7961186?gh_jid=7961186",
   "reason": "not in India"
  },
  {
@@ -27136,6 +27073,13 @@
   "company": "Samsara",
   "location": "Remote - Chicago",
   "url": "https://www.samsara.com/company/careers/roles/7961462?gh_jid=7961462",
+  "reason": "not in India"
+ },
+ {
+  "title": "Specialist Seller - Connected Maintenance - Public Sector",
+  "company": "Samsara",
+  "location": "Remote - TX",
+  "url": "https://www.samsara.com/company/careers/roles/7961459?gh_jid=7961459",
   "reason": "not in India"
  },
  {
@@ -27162,15 +27106,15 @@
  {
   "title": "Specialist Seller, Enterprise Core (Tracking Label)",
   "company": "Samsara",
-  "location": "Remote - CA; Remote - NC",
-  "url": "https://www.samsara.com/company/careers/roles/8325409?gh_jid=8325409",
+  "location": "Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/8202872?gh_jid=8202872",
   "reason": "not in India"
  },
  {
   "title": "Specialist Seller, Enterprise Core (Tracking Label)",
   "company": "Samsara",
-  "location": "Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/8202872?gh_jid=8202872",
+  "location": "Remote - CA; Remote - NC",
+  "url": "https://www.samsara.com/company/careers/roles/8325409?gh_jid=8325409",
   "reason": "not in India"
  },
  {
@@ -27337,15 +27281,15 @@
  {
   "title": "Sr. People Partner",
   "company": "Samsara",
-  "location": "Remote - Canada",
-  "url": "https://www.samsara.com/company/careers/roles/8288474?gh_jid=8288474",
+  "location": "Remote - CA; Remote - Chicago; Remote - DC; Remote - NYC; Remote - SF Bay Area",
+  "url": "https://www.samsara.com/company/careers/roles/8263224?gh_jid=8263224",
   "reason": "not in India"
  },
  {
   "title": "Sr. People Partner",
   "company": "Samsara",
-  "location": "Remote - CA; Remote - Chicago; Remote - DC; Remote - NYC; Remote - SF Bay Area",
-  "url": "https://www.samsara.com/company/careers/roles/8263224?gh_jid=8263224",
+  "location": "Remote - Canada",
+  "url": "https://www.samsara.com/company/careers/roles/8288474?gh_jid=8288474",
   "reason": "not in India"
  },
  {
@@ -27379,15 +27323,15 @@
  {
   "title": "Sr. Sales Operations Analyst",
   "company": "Samsara",
-  "location": "Remote - Mexico",
-  "url": "https://www.samsara.com/company/careers/roles/8400938?gh_jid=8400938",
+  "location": "Remote - Calgary; Remote - Edmonton; Remote - Montreal; Remote - Toronto; Remote - Vancouver",
+  "url": "https://www.samsara.com/company/careers/roles/8400940?gh_jid=8400940",
   "reason": "not in India"
  },
  {
   "title": "Sr. Sales Operations Analyst",
   "company": "Samsara",
-  "location": "Remote - Calgary; Remote - Edmonton; Remote - Montreal; Remote - Toronto; Remote - Vancouver",
-  "url": "https://www.samsara.com/company/careers/roles/8400940?gh_jid=8400940",
+  "location": "Remote - Mexico",
+  "url": "https://www.samsara.com/company/careers/roles/8400938?gh_jid=8400938",
   "reason": "not in India"
  },
  {
@@ -27428,13 +27372,6 @@
  {
   "title": "Staff Application Security Engineer",
   "company": "Samsara",
-  "location": "Remote - NYC",
-  "url": "https://www.samsara.com/company/careers/roles/8205146?gh_jid=8205146",
-  "reason": "not in India"
- },
- {
-  "title": "Staff Application Security Engineer",
-  "company": "Samsara",
   "location": "Atlanta, Georgia, United States; Remote - FL; Remote - PA",
   "url": "https://www.samsara.com/company/careers/roles/7852183?gh_jid=7852183",
   "reason": "not in India"
@@ -27442,15 +27379,8 @@
  {
   "title": "Staff Application Security Engineer",
   "company": "Samsara",
-  "location": "Remote - Dallas",
-  "url": "https://www.samsara.com/company/careers/roles/8205149?gh_jid=8205149",
-  "reason": "not in India"
- },
- {
-  "title": "Staff Application Security Engineer",
-  "company": "Samsara",
-  "location": "Remote - DC",
-  "url": "https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139",
+  "location": "United Kingdom",
+  "url": "https://www.samsara.com/company/careers/roles/8180630?gh_jid=8180630",
   "reason": "not in India"
  },
  {
@@ -27463,8 +27393,22 @@
  {
   "title": "Staff Application Security Engineer",
   "company": "Samsara",
-  "location": "United Kingdom",
-  "url": "https://www.samsara.com/company/careers/roles/8180630?gh_jid=8180630",
+  "location": "Remote - DC",
+  "url": "https://www.samsara.com/company/careers/roles/8205139?gh_jid=8205139",
+  "reason": "not in India"
+ },
+ {
+  "title": "Staff Application Security Engineer",
+  "company": "Samsara",
+  "location": "Remote - NYC",
+  "url": "https://www.samsara.com/company/careers/roles/8205146?gh_jid=8205146",
+  "reason": "not in India"
+ },
+ {
+  "title": "Staff Application Security Engineer",
+  "company": "Samsara",
+  "location": "Remote - Dallas",
+  "url": "https://www.samsara.com/company/careers/roles/8205149?gh_jid=8205149",
   "reason": "not in India"
  },
  {
@@ -27498,22 +27442,15 @@
  {
   "title": "Staff Product Designer",
   "company": "Samsara",
-  "location": "Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/8358690?gh_jid=8358690",
-  "reason": "not in India"
- },
- {
-  "title": "Staff Product Designer",
-  "company": "Samsara",
   "location": "Remote - Canada",
   "url": "https://www.samsara.com/company/careers/roles/8358704?gh_jid=8358704",
   "reason": "not in India"
  },
  {
-  "title": "Staff Software Engineer",
+  "title": "Staff Product Designer",
   "company": "Samsara",
-  "location": "Remote - Canada",
-  "url": "https://www.samsara.com/company/careers/roles/8115078?gh_jid=8115078",
+  "location": "Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/8358690?gh_jid=8358690",
   "reason": "not in India"
  },
  {
@@ -27521,6 +27458,13 @@
   "company": "Samsara",
   "location": "Remote - US",
   "url": "https://www.samsara.com/company/careers/roles/8064742?gh_jid=8064742",
+  "reason": "not in India"
+ },
+ {
+  "title": "Staff Software Engineer",
+  "company": "Samsara",
+  "location": "Remote - Canada",
+  "url": "https://www.samsara.com/company/careers/roles/8115078?gh_jid=8115078",
   "reason": "not in India"
  },
  {
@@ -27533,15 +27477,15 @@
  {
   "title": "Staff Software Engineer, DevEx",
   "company": "Samsara",
-  "location": "Remote - US",
-  "url": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
+  "location": "Remote - Canada",
+  "url": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
   "reason": "not in India"
  },
  {
   "title": "Staff Software Engineer, DevEx",
   "company": "Samsara",
-  "location": "Remote - Canada",
-  "url": "https://www.samsara.com/company/careers/roles/8109358?gh_jid=8109358",
+  "location": "Remote - US",
+  "url": "https://www.samsara.com/company/careers/roles/7752678?gh_jid=7752678",
   "reason": "not in India"
  },
  {
@@ -35772,15 +35716,15 @@
  {
   "title": "Programmatic Ads Sales Lead",
   "company": "Pinterest",
-  "location": "Chicago, IL, US",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8129654",
+  "location": "New York, NY, US",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8312674",
   "reason": "not in India"
  },
  {
   "title": "Programmatic Ads Sales Lead",
   "company": "Pinterest",
-  "location": "New York, NY, US",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8312674",
+  "location": "Chicago, IL, US",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8129654",
   "reason": "not in India"
  },
  {
@@ -35884,8 +35828,8 @@
  {
   "title": "Sr. Client Account Manager, Financial Services",
   "company": "Pinterest",
-  "location": "New York, NY, US",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8331469",
+  "location": "Toronto, ON, CA",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8475845",
   "reason": "not in India"
  },
  {
@@ -35898,8 +35842,8 @@
  {
   "title": "Sr. Client Account Manager, Financial Services",
   "company": "Pinterest",
-  "location": "Toronto, ON, CA",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8475845",
+  "location": "New York, NY, US",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8331469",
   "reason": "not in India"
  },
  {
@@ -35933,15 +35877,15 @@
  {
   "title": "Sr. Client Partner",
   "company": "Pinterest",
-  "location": "Singapore, SG",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8410813",
+  "location": "Tokyo, Japan",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8381752",
   "reason": "not in India"
  },
  {
   "title": "Sr. Client Partner",
   "company": "Pinterest",
-  "location": "Tokyo, Japan",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8381752",
+  "location": "Singapore, SG",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8410813",
   "reason": "not in India"
  },
  {
@@ -35949,6 +35893,13 @@
   "company": "Pinterest",
   "location": "Toronto, ON, CA",
   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510403",
+  "reason": "not in India"
+ },
+ {
+  "title": "Sr. Client Partner, Mid-Market",
+  "company": "Pinterest",
+  "location": "Sydney, AU ",
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510423",
   "reason": "not in India"
  },
  {
@@ -39795,13 +39746,6 @@
   "reason": "not in India"
  },
  {
-  "title": "Capital Markets Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "New York, NY",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
-  "reason": "not in India"
- },
- {
   "title": "Chief Compliance Officer, RH Lithuania",
   "company": "Robinhood",
   "location": "Vilnius, Lithuania",
@@ -39816,31 +39760,10 @@
   "reason": "not in India"
  },
  {
-  "title": "Corporate and Commercial Legal Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "Washington, DC",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
-  "reason": "not in India"
- },
- {
   "title": "Corporate Finance Intern (Summer 2027)",
   "company": "Robinhood",
   "location": "New York, NY",
   "url": "https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464",
-  "reason": "not in India"
- },
- {
-  "title": "Corporate Systems Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
-  "reason": "not in India"
- },
- {
-  "title": "Corporate Treasury Operations Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "New York, NY; Washington, DC",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
   "reason": "not in India"
  },
  {
@@ -39865,13 +39788,6 @@
   "reason": "not in India"
  },
  {
-  "title": "Crypto Compliance Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "New York, NY",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
-  "reason": "not in India"
- },
- {
   "title": "Crypto Compliance Lead, DeFi",
   "company": "Robinhood",
   "location": "Menlo Park, CA; New York, NY",
@@ -39886,13 +39802,6 @@
   "reason": "not in India"
  },
  {
-  "title": "Crypto Legal Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "Washington, DC",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
-  "reason": "not in India"
- },
- {
   "title": "Crypto Operations Specialist",
   "company": "Robinhood",
   "location": "New York, NY",
@@ -39904,6 +39813,13 @@
   "company": "Robinhood",
   "location": "New York, NY",
   "url": "https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710",
+  "reason": "not in India"
+ },
+ {
+  "title": "Customer Experience Associate, Money",
+  "company": "Robinhood",
+  "location": "Denver, CO; Westlake, TX",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8327450?t=gh_src=&gh_jid=8327450",
   "reason": "not in India"
  },
  {
@@ -40047,13 +39963,6 @@
   "reason": "not in India"
  },
  {
-  "title": "Enterprise Security Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-  "reason": "not in India"
- },
- {
   "title": "Events Marketing Manager",
   "company": "Robinhood",
   "location": "Menlo Park, CA; New York, NY",
@@ -40089,24 +39998,10 @@
   "reason": "not in India"
  },
  {
-  "title": "Financial Analyst Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "New York, NY",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
-  "reason": "not in India"
- },
- {
   "title": "Financial Operations Manager",
   "company": "Robinhood",
   "location": "Lake Mary, FL; New York, NY",
   "url": "https://boards.greenhouse.io/robinhood/jobs/8164884?t=gh_src=&gh_jid=8164884",
-  "reason": "not in India"
- },
- {
-  "title": "Financial Reporting Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
   "reason": "not in India"
  },
  {
@@ -40121,13 +40016,6 @@
   "company": "Robinhood",
   "location": "Bellevue, WA; Menlo Park, CA; New York, NY",
   "url": "https://boards.greenhouse.io/robinhood/jobs/8008723?t=gh_src=&gh_jid=8008723",
-  "reason": "not in India"
- },
- {
-  "title": "Government Affairs Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "Washington, DC",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
   "reason": "not in India"
  },
  {
@@ -40152,13 +40040,6 @@
   "reason": "not in India"
  },
  {
-  "title": "Internal Audit Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "Chicago, IL; Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
-  "reason": "not in India"
- },
- {
   "title": "Internal Audit Manager",
   "company": "Robinhood",
   "location": "Luxembourg, Luxembourg (Bitstamp)",
@@ -40177,13 +40058,6 @@
   "company": "Robinhood",
   "location": "Menlo Park, CA; New York, NY",
   "url": "https://boards.greenhouse.io/robinhood/jobs/8250286?t=gh_src=&gh_jid=8250286",
-  "reason": "not in India"
- },
- {
-  "title": "Internal Communications Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "New York, NY",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
   "reason": "not in India"
  },
  {
@@ -40341,13 +40215,6 @@
   "reason": "not in India"
  },
  {
-  "title": "Product Design Intern (Summer 2027)",
-  "company": "Robinhood",
-  "location": "New York, NY",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
-  "reason": "not in India"
- },
- {
   "title": "Product Manager, Regulatory",
   "company": "Robinhood",
   "location": "Toronto, Canada",
@@ -40397,10 +40264,10 @@
   "reason": "not in India"
  },
  {
-  "title": "Security Risk Management Intern (Summer 2027)",
+  "title": " Sanctions Crypto Investigator ",
   "company": "Robinhood",
-  "location": "Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
+  "location": "Denver, CO; New York, NY; Westlake, TX",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8162450?t=gh_src=&gh_jid=8162450",
   "reason": "not in India"
  },
  {
@@ -40673,13 +40540,6 @@
   "title": "Senior Software Engineer",
   "company": "Robinhood",
   "location": "Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8477118?t=gh_src=&gh_jid=8477118",
-  "reason": "not in India"
- },
- {
-  "title": "Senior Software Engineer",
-  "company": "Robinhood",
-  "location": "Menlo Park, CA",
   "url": "https://boards.greenhouse.io/robinhood/jobs/8469647?t=gh_src=&gh_jid=8469647",
   "reason": "not in India"
  },
@@ -40688,6 +40548,13 @@
   "company": "Robinhood",
   "location": "Menlo Park, CA",
   "url": "https://boards.greenhouse.io/robinhood/jobs/8469593?t=gh_src=&gh_jid=8469593",
+  "reason": "not in India"
+ },
+ {
+  "title": "Senior Software Engineer",
+  "company": "Robinhood",
+  "location": "Menlo Park, CA",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8477118?t=gh_src=&gh_jid=8477118",
   "reason": "not in India"
  },
  {
@@ -40950,13 +40817,6 @@
   "reason": "not in India"
  },
  {
-  "title": "Software Engineering Intern, iOS (Summer 2027)",
-  "company": "Robinhood",
-  "location": "Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-  "reason": "not in India"
- },
- {
   "title": "Software Engineer, Trust & Safety",
   "company": "Robinhood",
   "location": "London, UK",
@@ -41064,15 +40924,15 @@
  {
   "title": "Staff Software Engineer, Backend Platform",
   "company": "Robinhood",
-  "location": "Toronto, Canada",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8244209?t=gh_src=&gh_jid=8244209",
+  "location": "New York, NY",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8266107?t=gh_src=&gh_jid=8266107",
   "reason": "not in India"
  },
  {
   "title": "Staff Software Engineer, Backend Platform",
   "company": "Robinhood",
-  "location": "New York, NY",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8266107?t=gh_src=&gh_jid=8266107",
+  "location": "Toronto, Canada",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8244209?t=gh_src=&gh_jid=8244209",
   "reason": "not in India"
  },
  {
@@ -41106,15 +40966,15 @@
  {
   "title": "Staff Software Engineer, Tokenization",
   "company": "Robinhood",
-  "location": "Toronto, Canada",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/7489952?t=gh_src=&gh_jid=7489952",
+  "location": "Menlo Park, CA; New York, NY",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950",
   "reason": "not in India"
  },
  {
   "title": "Staff Software Engineer, Tokenization",
   "company": "Robinhood",
-  "location": "Menlo Park, CA; New York, NY",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950",
+  "location": "Toronto, Canada",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/7489952?t=gh_src=&gh_jid=7489952",
   "reason": "not in India"
  },
  {
@@ -41148,15 +41008,15 @@
  {
   "title": "Support Engineer",
   "company": "Robinhood",
-  "location": "Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&gh_jid=8521254",
+  "location": "Denver, CO",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950",
   "reason": "not in India"
  },
  {
   "title": "Support Engineer",
   "company": "Robinhood",
-  "location": "Denver, CO",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950",
+  "location": "Menlo Park, CA",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8521254?t=gh_src=&gh_jid=8521254",
   "reason": "not in India"
  },
  {
@@ -47456,14 +47316,14 @@
   "title": "Account Executive - Enterprise Sales",
   "company": "New Relic",
   "location": "Tokyo, Japan",
-  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5497331008",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5497332008",
   "reason": "not in India"
  },
  {
   "title": "Account Executive - Enterprise Sales",
   "company": "New Relic",
   "location": "Tokyo, Japan",
-  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5497332008",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5497331008",
   "reason": "not in India"
  },
  {
@@ -47485,13 +47345,6 @@
   "company": "New Relic",
   "location": "Atlanta, Georgia, USA; Austin, Texas, USA; Chicago, Illinois, USA; Dallas, Texas, USA; Jersey City, New Jersey, USA; Los Angeles, California, USA; Phoenix, Arizona, USA; Portland, Oregon, USA; Sacramento, California, USA; Salt Lake City, Utah, USA; San Diego, California, USA; Seattle, Washington, USA",
   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5368778008",
-  "reason": "not in India"
- },
- {
-  "title": "Director, Product Marketing - Observability",
-  "company": "New Relic",
-  "location": "Atlanta, Georgia, USA; Austin, Texas, USA; Charleston, South Carolina, USA; Charlotte, North Carolina, USA; Chicago, Illinois, USA; Cleveland, Ohio, USA; Detroit, Michigan, USA; Houston, Texas, USA; Philadelphia, Pennsylvania, USA; Portland, Oregon, USA; Salt Lake City, Utah, USA",
-  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5521772008",
   "reason": "not in India"
  },
  {
@@ -47582,14 +47435,14 @@
   "title": "Senior Account Executive - Enterprise Sales (Japan)(担当領域：小売・卸売業(中間流通業)・不動産・運輸)",
   "company": "New Relic",
   "location": "Tokyo, Japan",
-  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5232041008",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5183911008",
   "reason": "not in India"
  },
  {
   "title": "Senior Account Executive - Enterprise Sales (Japan)(担当領域：小売・卸売業(中間流通業)・不動産・運輸)",
   "company": "New Relic",
   "location": "Tokyo, Japan",
-  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5183911008",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5232041008",
   "reason": "not in India"
  },
  {
@@ -47665,6 +47518,13 @@
  {
   "title": "Senior Technical Success Manager",
   "company": "New Relic",
+  "location": "San Francisco, California, USA",
+  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5517834008",
+  "reason": "not in India"
+ },
+ {
+  "title": "Senior Technical Success Manager",
+  "company": "New Relic",
   "location": "Tokyo, Japan",
   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5470875008",
   "reason": "not in India"
@@ -47675,13 +47535,6 @@
   "location": "Bangalore, India; Mumbai, India",
   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5506211008",
   "reason": "senior title"
- },
- {
-  "title": "Senior Technical Success Manager",
-  "company": "New Relic",
-  "location": "San Francisco, California, USA",
-  "url": "https://job-boards.greenhouse.io/newrelic/jobs/5517834008",
-  "reason": "not in India"
  },
  {
   "title": "Solutions Consultant II (Japan)",
@@ -71652,6 +71505,13 @@
   "reason": "asks for 1+ years of experience"
  },
  {
+  "title": "Senior Growth Manager I",
+  "company": "SWIGGY",
+  "location": "Dhanbad, JH, India",
+  "url": "https://jobs.smartrecruiters.com/Swiggy/6000000001676875",
+  "reason": "senior title"
+ },
+ {
   "title": "Captain 2 - Trip Assist",
   "company": "SWIGGY",
   "location": "Bengaluru, KA, India",
@@ -81659,27 +81519,6 @@
   "company": "Karya",
   "location": "Bengaluru ",
   "url": "https://job-boards.greenhouse.io/karya/jobs/5498642008",
-  "reason": "AI: not entry-level"
- },
- {
-  "title": "Applied AI Research Engineer",
-  "company": "Enterpret",
-  "location": "Bengaluru",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/7580532003",
-  "reason": "AI: not entry-level"
- },
- {
-  "title": "Founder’s Office: Revenue Operations & Systems (RevOps)",
-  "company": "Enterpret",
-  "location": "Bengaluru, Onsite",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/8194486003",
-  "reason": "AI: not entry-level"
- },
- {
-  "title": "GTM Engineer, Growth",
-  "company": "Enterpret",
-  "location": "Bengaluru",
-  "url": "https://job-boards.greenhouse.io/enterpret/jobs/8215306003",
   "reason": "AI: not entry-level"
  },
  {
